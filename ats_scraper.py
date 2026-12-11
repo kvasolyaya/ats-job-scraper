@@ -164,6 +164,7 @@ INDUSTRY = RX(r"\bi-?gaming\b|\bcasino|\bsports?book|\bbetting\b|\bgambling\b|\b
 
 GERMAN_TITLE = RX(r"german|deutsch|\bdach\b|\(m/w/d\)|\bm/w/d\b")
 OTHER_LANG_TITLE = RX(r"\b(dutch|french|spanish|italian|polish|portuguese|swedish|danish|norwegian|finnish|czech|nordic|benelux)[- ]?(speaking|speaker|native)|\((dutch|french|spanish|italian|polish|portuguese)\)")
+OTHER_LANG_REQ = RX(r"(fluent|native|proficient|business[- ]level)[^.\n]{0,25}\b(dutch|french|spanish|italian|polish|portuguese|swedish|danish|norwegian|finnish|czech|russian|arabic)\b(?![^.\n]{0,40}(plus|bonus|nice to have|advantage))")
 GERMAN_REQ = RX(r"(fluent|native|business[- ]fluent|excellent|proficien\w*|strong|full professional)[^.\n]{0,40}\bgerman\b|"
                 r"\bgerman\b[^.\n]{0,40}\b(required|is a must|mandatory|essential|c1|c2|native|fluent)|"
                 r"deutschkenntnisse|flie(ß|ss)end(e|es)? deutsch|\bdach (market|region|territory)")
@@ -215,6 +216,9 @@ def bucket(job):
     m = OTHER_LANG_TITLE.search(t)
     if m:
         return "other_language_required", "title: " + m.group(0)
+    m = OTHER_LANG_REQ.search(desc)
+    if m:
+        return "other_language_required", m.group(0)
     if len(GERMAN_WORDS.findall(head)) > 25:
         return "german_or_dach", "posting written in German"
     if is_gtm and not is_sdr:
