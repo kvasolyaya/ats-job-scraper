@@ -161,7 +161,7 @@ ROLE_TOO_SENIOR = RX(r"\b(team lead|manager|director|head of|vp|vice president|c
 # Olya 2026-12-11: junior AE / CS titles are fine (senior ones are not)
 JUNIOR_AECS = RX(r"\b(junior|jr\.?|associate|entry[- ]level|graduate|trainee)\b.*\b(account executive|sales executive|customer success|csm|account development)\b|"
                  r"\b(account executive|sales executive|customer success)\b.*\b(junior|jr\.?|associate|entry[- ]level)\b")
-EXCLUDED_COMPANIES = {"watershed", "moss"}
+EXCLUDED_COMPANIES = {"watershed", "moss", "huzzle", "jobgether"}   # huzzle/jobgether = staffing marketplaces, not product companies
 MANAGER_TITLE = RX(r"\b(team lead|lead of|manager|head|director|vp|principal|staff|account executive|\bae\b|customer success|csm|account manager|partnership|recruit|marketing)\b")
 YEARS = re.compile(r"(\d{1,2})\s*(?:\+|-\s*\d{1,2})?\s*(?:or more\s*)?years?", re.I)
 MAX_YEARS = 4   # Olya's cap for SDR/BDR postings (set via --max-years)
@@ -193,7 +193,7 @@ EUROPE = RX(r"\b(europe|european|emea|\beu\b|cet|cest|uk|united kingdom|ireland|
             r"france|paris|spain|madrid|barcelona|portugal|lisbon|netherlands|amsterdam|belgium|brussels|poland|warsaw|"
             r"czech|prague|austria|vienna|switzerland|zurich|italy|milan|sweden|stockholm|denmark|copenhagen|norway|oslo|"
             r"finland|helsinki|estonia|tallinn|latvia|lithuania|romania|bulgaria|greece|croatia|hungary|ukraine|kyiv|"
-            r"lviv|serbia|slovakia|slovenia|luxembourg|cyprus|malta)\b")
+            r"london|manchester|edinburgh|dublin|lviv|serbia|slovakia|slovenia|luxembourg|cyprus|malta)\b")
 GERMANY = RX(r"\b(germany|deutschland|berlin)\b")
 REMOTE = RX(r"\bremote\b|work from anywhere|distributed|home[- ]based")
 NON_EUROPE_ONLY = RX(r"\b(united states|usa|u\.s\.|us only|north america|americas|canada|toronto|new york|san francisco|"
