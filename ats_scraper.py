@@ -158,6 +158,9 @@ ROLE_SDR = RX(r"\b(sdr|bdr|adr)\b|sales development|business development rep|bus
 ROLE_GTM = RX(r"\bgtm engineer|go[- ]to[- ]market engineer|growth engineer|revenue engineer|gtm automation|outbound engineer")
 ROLE_TOO_SENIOR = RX(r"\b(team lead|manager|director|head of|vp|vice president|chief|account executive)\b")
 
+# Olya 2026-12-11: junior AE / CS titles are fine (senior ones are not)
+JUNIOR_AECS = RX(r"\b(junior|jr\.?|associate|entry[- ]level|graduate|trainee)\b.*\b(account executive|sales executive|customer success|csm|account development)\b|"
+                 r"\b(account executive|sales executive|customer success)\b.*\b(junior|jr\.?|associate|entry[- ]level)\b")
 EXCLUDED_COMPANIES = {"watershed", "moss"}
 MANAGER_TITLE = RX(r"\b(team lead|lead of|manager|head|director|vp|principal|staff|account executive|\bae\b|customer success|csm|account manager|partnership|recruit|marketing)\b")
 YEARS = re.compile(r"(\d{1,2})\s*(?:\+|-\s*\d{1,2})?\s*(?:or more\s*)?years?", re.I)
@@ -208,7 +211,8 @@ def bucket(job):
 
     if co in EXCLUDED_COMPANIES:
         return "excluded_company", co
-    is_sdr = bool(ROLE_SDR.search(t)) and not ROLE_TOO_SENIOR.search(t.replace("Business Development Rep", "")) \
+    is_junior_aecs = bool(JUNIOR_AECS.search(t)) and not re.search(r"\b(senior|sr\.?|lead|head|director|vp|manager|principal)\b", t, re.I)
+    is_sdr = is_junior_aecs or bool(ROLE_SDR.search(t)) and not ROLE_TOO_SENIOR.search(t.replace("Business Development Rep", "")) \
         and not MANAGER_TITLE.search(t.replace("Business Development Rep", ""))
     is_gtm = bool(ROLE_GTM.search(t))
     if not (is_sdr or is_gtm):
