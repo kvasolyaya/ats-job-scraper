@@ -159,6 +159,18 @@ ROLE_GTM = RX(r"\bgtm engineer|go[- ]to[- ]market engineer|growth engineer|reven
 ROLE_TOO_SENIOR = RX(r"\b(team lead|manager|director|head of|vp|vice president|chief|account executive)\b")
 
 EXCLUDED_COMPANIES = {"watershed", "moss"}
+MANAGER_TITLE = RX(r"\b(team lead|lead of|manager|head|director|vp|principal|staff|account executive|\bae\b|customer success|csm|account manager|partnership|recruit|marketing)\b")
+YEARS = re.compile(r"(\d{1,2})\s*(?:\+|-\s*\d{1,2})?\s*(?:or more\s*)?years?", re.I)
+MAX_YEARS = 4   # Olya's cap for SDR/BDR postings (set via --max-years)
+
+def min_years_required(desc):
+    """Smallest 'N years' figure found near the word experience; None if none found."""
+    found = []
+    for m in YEARS.finditer(desc):
+        ctx = desc[max(0, m.start() - 80): m.end() + 80].lower()
+        if "experience" in ctx or "background" in ctx or "track record" in ctx:
+            found.append(int(m.group(1)))
+    return min(found) if found else None
 INDUSTRY = RX(r"\bi-?gaming\b|\bcasino|\bsports?book|\bbetting\b|\bgambling\b|\bcrypto|\bblockchain\b|\bweb3\b|"
               r"\bdefi\b|\bnft\b|affiliate (marketing|network|program|manager)")
 
@@ -196,7 +208,8 @@ def bucket(job):
 
     if co in EXCLUDED_COMPANIES:
         return "excluded_company", co
-    is_sdr = bool(ROLE_SDR.search(t)) and not ROLE_TOO_SENIOR.search(t.replace("Business Development Rep", ""))
+    is_sdr = bool(ROLE_SDR.search(t)) and not ROLE_TOO_SENIOR.search(t.replace("Business Development Rep", "")) \
+        and not MANAGER_TITLE.search(t.replace("Business Development Rep", ""))
     is_gtm = bool(ROLE_GTM.search(t))
     if not (is_sdr or is_gtm):
         return "not_target_role", ""
@@ -221,6 +234,10 @@ def bucket(job):
         return "other_language_required", m.group(0)
     if len(GERMAN_WORDS.findall(head)) > 25:
         return "german_or_dach", "posting written in German"
+    if is_sdr:
+        y = min_years_required(desc)
+        if y is not None and y > MAX_YEARS:
+            return "too_experienced", f"asks {y}+ years"
     if is_gtm and not is_sdr:
         return "gtm_engineer_maybe", "GTM engineer title"
 
@@ -238,7 +255,7 @@ def bucket(job):
     return "location_unclear", loc or "no location"
 
 ORDER = ["priority_germany_berlin", "europe_remote", "location_unclear", "gtm_engineer_maybe",
-         "commission_only", "europe_onsite_other", "german_or_dach", "other_language_required", "excluded_industry",
+         "commission_only", "europe_onsite_other", "german_or_dach", "other_language_required", "too_experienced", "excluded_industry",
          "excluded_company", "outside_europe", "not_target_role"]
 WRITE = set(ORDER) - {"not_target_role"}   # irrelevant titles are counted, not written
 
@@ -261,10 +278,18 @@ def main():
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
     ap.add_argument("--seen", default=os.path.join(HERE, "..", "job-alerts", "seen-jobs.csv"))
     ap.add_argument("--ats", default="greenhouse,lever,ashby,workable")
+    ap.add_argument("--max-years", type=int, default=4, help="skip SDR/BDR postings asking more years than this")
+    ap.add_argument("--state", default=os.path.join(HERE, "state", "emitted-urls.txt"),
+                    help="URLs already written in earlier runs; only new ones are written (empty file = first run)")
+    ap.add_argument("--discover", default="", help="CSV/txt of company names: probe slugs on the 4 ATS, write discovered-companies.csv, exit")
     ap.add_argument("--days", type=int, default=0,
                     help="only keep jobs posted in the last N days (0 = all). Jobs with no posted date are kept.")
     a = ap.parse_args()
 
+    global MAX_YEARS
+    MAX_YEARS = a.max_years
+    if a.discover:
+        return discover(a.discover, a.out)
     wanted = {x.strip() for x in a.ats.split(",")}
     seen_urls, seen_pairs = load_seen(a.seen)
     rows, errors = [], []
@@ -293,6 +318,18 @@ def main():
         cutoff = (dt.date.today() - dt.timedelta(days=a.days)).isoformat()
         rows = [r for r in rows if not r["posted"] or r["posted"] >= cutoff]
 
+    emitted = set()
+    if os.path.exists(a.state):
+        emitted = {l.strip() for l in open(a.state, encoding="utf-8") if l.strip()}
+    fresh = [r for r in rows if r["url"].rstrip("/") not in emitted]
+    rows_all = rows
+    rows = fresh
+    os.makedirs(os.path.dirname(a.state) or ".", exist_ok=True)
+    with open(a.state, "a", encoding="utf-8") as f:
+        for r in rows:
+            if r["bucket"] in WRITE:
+                f.write(r["url"].rstrip("/") + "\n")
+
     os.makedirs(a.out, exist_ok=True)
     today = dt.date.today().isoformat()
     out_csv = os.path.join(a.out, f"ats-jobs-{today}.csv")
@@ -308,7 +345,7 @@ def main():
     counts = {b: sum(1 for r in rows if r["bucket"] == b) for b in ORDER}
     new = {b: sum(1 for r in rows if r["bucket"] == b and not r["seen_before"]) for b in ORDER}
     lines = [f"# ATS scrape {today}", "",
-             f"Companies: {len(companies)} ({len(errors)} failed). Jobs fetched: {len(rows)}.", "",
+             f"Companies: {len(companies)} ({len(errors)} failed). Jobs fetched: {len(rows_all)}; new since last run: {len(rows)}.", "",
              "| bucket | total | new |", "|---|---|---|"]
     lines += [f"| {b} | {counts[b]} | {new[b]} |" for b in ORDER]
     if errors:
@@ -318,6 +355,54 @@ def main():
         f.write(summary)
     print(summary)
     print(f"Wrote {len(keep)} rows to {out_csv}")
+
+def slug_variants(name):
+    n = re.sub(r"\(.*?\)", "", name).lower()
+    n = re.sub(r"[^a-z0-9 .&-]", "", n)
+    words = [w for w in re.split(r"[ .&-]+", n) if w and w not in {"gmbh", "inc", "ltd", "ag", "se", "llc", "ai", "labs", "the", "group", "global"}] or n.split()
+    out = ["".join(words), "-".join(words), words[0] if words else ""]
+    out.append("".join(w for w in re.split(r"[ .&-]+", n) if w))
+    out.append("-".join(w for w in re.split(r"[ .&-]+", n) if w))
+    seen, res = set(), []
+    for v in out:
+        if v and len(v) > 2 and v not in seen:
+            seen.add(v); res.append(v)
+    return res
+
+def discover(path, outdir):
+    """For each company name, try the public job-board feed of each ATS under a few slug guesses."""
+    names = []
+    with open(path, newline="", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip().split(",")[0].strip().strip('"')
+            if line and line.lower() != "company":
+                names.append(line)
+    names = list(dict.fromkeys(names))
+    found = []
+    for i, name in enumerate(names, 1):
+        hit = False
+        for slug in slug_variants(name):
+            for ats in ("greenhouse", "ashby", "lever", "workable"):
+                try:
+                    jobs = FETCHERS[ats](slug)
+                except Exception:
+                    jobs = None
+                time.sleep(0.4)
+                if jobs:
+                    sample = jobs[0]["title"] + " | " + jobs[0]["location"]
+                    found.append(dict(company=name, ats=ats, slug=slug, note=f"discovered {dt.date.today()}; {len(jobs)} jobs; sample: {sample}"))
+                    print(f"[{i}/{len(names)}] {name}: {ats}/{slug} ({len(jobs)} jobs)", file=sys.stderr)
+                    hit = True
+                    break
+            if hit:
+                break
+        if not hit:
+            print(f"[{i}/{len(names)}] {name}: not found", file=sys.stderr)
+    os.makedirs(outdir, exist_ok=True)
+    with open(os.path.join(outdir, "discovered-companies.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["company", "ats", "slug", "note"])
+        w.writeheader(); w.writerows(found)
+    print(f"Discovered {len(found)} of {len(names)}")
 
 if __name__ == "__main__":
     main()
