@@ -52,7 +52,7 @@ def fetch_greenhouse(slug):
         try:
             data = get_json(f"https://{host}/v1/boards/{slug}/jobs?content=true")
             break
-        except urllib.error.HTTPError as e:
+        except (urllib.error.HTTPError, urllib.error.URLError) as e:
             last = e
             time.sleep(DELAY)
     else:
@@ -156,7 +156,7 @@ ROLE_SDR = RX(r"\b(sdr|bdr|adr)\b|sales development|business development rep|bus
               r"account development rep|outbound (sales|rep)|lead generation (rep|specialist)|pipeline (generation|development)|"
               r"market development rep")
 ROLE_GTM = RX(r"\bgtm engineer|go[- ]to[- ]market engineer|growth engineer|revenue engineer|gtm automation|outbound engineer")
-ROLE_TOO_SENIOR = RX(r"\b(manager|director|head of|vp|vice president|chief|account executive)\b")
+ROLE_TOO_SENIOR = RX(r"\b(team lead|manager|director|head of|vp|vice president|chief|account executive)\b")
 
 EXCLUDED_COMPANIES = {"watershed", "moss"}
 INDUSTRY = RX(r"\bi-?gaming\b|\bcasino|\bsports?book|\bbetting\b|\bgambling\b|\bcrypto|\bblockchain\b|\bweb3\b|"
@@ -181,7 +181,7 @@ GERMANY = RX(r"\b(germany|deutschland|berlin)\b")
 REMOTE = RX(r"\bremote\b|work from anywhere|distributed|home[- ]based")
 NON_EUROPE_ONLY = RX(r"\b(united states|usa|u\.s\.|us only|north america|americas|canada|toronto|new york|san francisco|"
                      r"austin|chicago|boston|seattle|latam|brazil|mexico|apac|singapore|sydney|australia|india|bangalore|"
-                     r"japan|tokyo|dubai|uae|israel|tel aviv|south africa|philippines)\b")
+                     r"japan|tokyo|dubai|uae|israel|tel aviv|south africa|philippines|s[aã]o paulo|bogot[aá]|buenos aires|mumbai|manila)\b")
 
 def bucket(job):
     """Return (bucket, reason). Buckets, in priority order of checks:
