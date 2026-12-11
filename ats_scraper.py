@@ -211,7 +211,7 @@ def bucket(job):
 
     if co in EXCLUDED_COMPANIES:
         return "excluded_company", co
-    is_junior_aecs = bool(JUNIOR_AECS.search(t)) and not re.search(r"\b(senior|sr\.?|lead|head|director|vp|manager|principal)\b", t, re.I)
+    is_junior_aecs = bool(JUNIOR_AECS.search(t)) and not re.search(r"\b(senior|sr\.?|lead|head|director|vp|principal)\b", t, re.I)
     is_sdr = is_junior_aecs or bool(ROLE_SDR.search(t)) and not ROLE_TOO_SENIOR.search(t.replace("Business Development Rep", "")) \
         and not MANAGER_TITLE.search(t.replace("Business Development Rep", ""))
     is_gtm = bool(ROLE_GTM.search(t))
