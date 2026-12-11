@@ -285,6 +285,8 @@ def main():
     ap.add_argument("--max-years", type=int, default=4, help="skip SDR/BDR postings asking more years than this")
     ap.add_argument("--state", default=os.path.join(HERE, "state", "emitted-urls.txt"),
                     help="URLs already written in earlier runs; only new ones are written (empty file = first run)")
+    ap.add_argument("--chunk", type=int, default=-1, help="with --discover: only probe names [chunk*size, (chunk+1)*size)")
+    ap.add_argument("--chunk-size", type=int, default=50)
     ap.add_argument("--discover", default="", help="CSV/txt of company names: probe slugs on the 4 ATS, write discovered-companies.csv, exit")
     ap.add_argument("--days", type=int, default=0,
                     help="only keep jobs posted in the last N days (0 = all). Jobs with no posted date are kept.")
@@ -293,7 +295,7 @@ def main():
     global MAX_YEARS
     MAX_YEARS = a.max_years
     if a.discover:
-        return discover(a.discover, a.out)
+        return discover(a.discover, a.out, a.chunk, a.chunk_size)
     wanted = {x.strip() for x in a.ats.split(",")}
     seen_urls, seen_pairs = load_seen(a.seen)
     rows, errors = [], []
@@ -373,7 +375,7 @@ def slug_variants(name):
             seen.add(v); res.append(v)
     return res
 
-def discover(path, outdir):
+def discover(path, outdir, chunk=-1, size=50):
     """For each company name, try the public job-board feed of each ATS under a few slug guesses."""
     names = []
     with open(path, newline="", encoding="utf-8") as f:
@@ -382,6 +384,8 @@ def discover(path, outdir):
             if line and line.lower() != "company":
                 names.append(line)
     names = list(dict.fromkeys(names))
+    if chunk >= 0:
+        names = names[chunk * size:(chunk + 1) * size]
     found = []
     for i, name in enumerate(names, 1):
         hit = False
@@ -402,8 +406,9 @@ def discover(path, outdir):
                 break
         if not hit:
             print(f"[{i}/{len(names)}] {name}: not found", file=sys.stderr)
-    os.makedirs(outdir, exist_ok=True)
-    with open(os.path.join(outdir, "discovered-companies.csv"), "w", newline="", encoding="utf-8") as f:
+    os.makedirs(os.path.join(outdir, "discovered") if chunk >= 0 else outdir, exist_ok=True)
+    fname = "discovered-companies.csv" if chunk < 0 else f"discovered-chunk-{chunk:02d}.csv"
+    with open(os.path.join(outdir, "discovered", fname) if chunk >= 0 else os.path.join(outdir, fname), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["company", "ats", "slug", "note"])
         w.writeheader(); w.writerows(found)
     print(f"Discovered {len(found)} of {len(names)}")

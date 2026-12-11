@@ -6,16 +6,20 @@ permissions:
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - uses: actions/checkout@v4
-      - name: Probe public job-board feeds for the names in names.txt
-        run: python3 ats_scraper.py --discover names.txt --out out
+      - name: Probe public job-board feeds for 50 names
+        run: python3 ats_scraper.py --discover names.txt --chunk ${{ matrix.chunk }} --chunk-size 50 --out out
       - name: Save results
         run: |
           git config user.name "ats-scraper"
           git config user.email "ats-scraper@users.noreply.github.com"
           git add out
-          git commit -m "Discovered company boards $(date -u +%F)" || echo "nothing"
-          git pull --rebase origin main || true
-          git push
+          git commit -m "Discovered boards, chunk ${{ matrix.chunk }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break || sleep 5; done
