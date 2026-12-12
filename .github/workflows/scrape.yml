@@ -1,7 +1,7 @@
 name: Daily ATS scrape
 on:
   schedule:
-    - cron: "0 4 * * *"   # 05:00 Berlin in winter, 06:00 in summer; results ready before the 07:00 vetting
+    - cron: "0 3 * * *"   # about 04:00 Berlin; GitHub often starts scheduled runs up to ~80 min late
   workflow_dispatch:
     inputs:
       days:
