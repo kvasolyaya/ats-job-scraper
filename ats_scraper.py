@@ -161,6 +161,15 @@ ROLE_TOO_SENIOR = RX(r"\b(team lead|manager|director|head of|vp|vice president|c
 # Olya 2026-12-11: junior AE / CS titles are fine (senior ones are not)
 JUNIOR_AECS = RX(r"\b(junior|jr\.?|associate|entry[- ]level|graduate|trainee)\b.*\b(account executive|sales executive|customer success|csm|account development)\b|"
                  r"\b(account executive|sales executive|customer success)\b.*\b(junior|jr\.?|associate|entry[- ]level)\b")
+# 2026-12-12 scope widening (Olya): other roles her experience transfers to. Customer success, AE and BDM only when junior.
+ROLE_OPS = RX(r"business operations|\bbizops\b|sales operations|revenue operations|\brevops\b|gtm operations|go[- ]to[- ]market operations|"
+              r"sales enablement|operations (associate|analyst|coordinator|specialist)|growth operations")
+ROLE_SUPPORT = RX(r"customer support|support (specialist|agent|representative|associate|engineer)|customer care|customer experience (associate|specialist)|"
+                  r"technical support|customer service|onboarding specialist|implementation specialist")
+ROLE_FOUNDERS = RX(r"founders?['’]?s? associate|founder['’]?s office|business associate|strategy (and|&) operations associate")
+ROLE_BDM = RX(r"business development (manager|executive|associate)|sales executive")
+SENIOR_WORDS = RX(r"\b(senior|sr\.?|lead|head|director|vp|principal|staff|chief|manager)\b")
+JUNIOR_WORDS = RX(r"\b(junior|jr\.?|associate|entry[- ]level|graduate|trainee)\b")
 EXCLUDED_COMPANIES = {"watershed", "moss", "huzzle", "jobgether"}   # huzzle/jobgether = staffing marketplaces, not product companies
 MANAGER_TITLE = RX(r"\b(team lead|lead of|manager|head|director|vp|principal|staff|account executive|\bae\b|customer success|csm|account manager|partnership|recruit|marketing)\b")
 YEARS = re.compile(r"(\d{1,2})\s*(?:\+|-\s*\d{1,2})?\s*(?:or more\s*)?years?", re.I)
@@ -215,6 +224,16 @@ def bucket(job):
     is_sdr = is_junior_aecs or bool(ROLE_SDR.search(t)) and not ROLE_TOO_SENIOR.search(t.replace("Business Development Rep", "")) \
         and not MANAGER_TITLE.search(t.replace("Business Development Rep", ""))
     is_gtm = bool(ROLE_GTM.search(t))
+    family = "sdr_bdr" if is_sdr else ""
+    if is_junior_aecs:
+        family = "junior_ae_cs"
+    elif not is_sdr and not SENIOR_WORDS.search(t):
+        if ROLE_OPS.search(t): family, is_sdr = "bizops", True
+        elif ROLE_SUPPORT.search(t): family, is_sdr = "support", True
+        elif ROLE_FOUNDERS.search(t): family, is_sdr = "founders_associate", True
+    if not is_sdr and ROLE_BDM.search(t) and JUNIOR_WORDS.search(t) and not re.search(r"\b(senior|sr\.?|lead|head|director|vp|principal|chief)\b", t, re.I):
+        family, is_sdr = "junior_bdm", True
+    job["role_family"] = family
     if not (is_sdr or is_gtm):
         return "not_target_role", ""
     m = INDUSTRY.search(t + " " + desc)
@@ -238,7 +257,7 @@ def bucket(job):
         return "other_language_required", m.group(0)
     if len(GERMAN_WORDS.findall(head)) > 25:
         return "german_or_dach", "posting written in German"
-    if is_sdr:
+    if is_sdr:  # any role family: cap years asked
         y = min_years_required(desc)
         if y is not None and y > MAX_YEARS:
             return "too_experienced", f"asks {y}+ years"
@@ -261,7 +280,7 @@ def bucket(job):
 ORDER = ["priority_germany_berlin", "europe_remote", "location_unclear", "gtm_engineer_maybe",
          "commission_only", "europe_onsite_other", "german_or_dach", "other_language_required", "too_experienced", "excluded_industry",
          "excluded_company", "outside_europe", "not_target_role"]
-WRITE = set(ORDER) - {"not_target_role"}   # irrelevant titles are counted, not written
+WRITE = set(ORDER) - {"not_target_role", "commission_only"}   # commission-only is a hard no for any role (Olya 2026-12-12): counted, never written   # irrelevant titles are counted, not written
 
 # ---------------------------------------------------------------- main
 
@@ -339,7 +358,7 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     today = dt.date.today().isoformat()
     out_csv = os.path.join(a.out, f"ats-jobs-{today}.csv")
-    cols = ["bucket", "bucket_reason", "seen_before", "company", "title", "location", "workplace",
+    cols = ["bucket", "bucket_reason", "role_family", "seen_before", "company", "title", "location", "workplace",
             "comp", "url", "ats", "posted", "description"]
     keep = sorted((r for r in rows if r["bucket"] in WRITE),
                   key=lambda r: (ORDER.index(r["bucket"]), r["seen_before"], r["company"].lower()))
