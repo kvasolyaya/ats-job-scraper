@@ -512,6 +512,8 @@ def main():
 
     global MAX_YEARS
     MAX_YEARS = a.max_years
+    global DISCOVER_ATS
+    DISCOVER_ATS = [x.strip() for x in a.ats.split(",") if x.strip() in FETCHERS]
     if a.discover:
         return discover(a.discover, a.out, a.chunk, a.chunk_size)
     wanted = {x.strip() for x in a.ats.split(",")}
@@ -594,6 +596,8 @@ def slug_variants(name):
             seen.add(v); res.append(v)
     return res
 
+DISCOVER_ATS = ["greenhouse", "ashby", "lever", "workable"]
+
 def discover(path, outdir, chunk=-1, size=50):
     """For each company name, try the public job-board feed of each ATS under a few slug guesses."""
     names = []
@@ -609,7 +613,7 @@ def discover(path, outdir, chunk=-1, size=50):
     for i, name in enumerate(names, 1):
         hit = False
         for slug in slug_variants(name):
-            for ats in ("greenhouse", "ashby", "lever", "workable", "personio", "recruitee", "teamtailor", "smartrecruiters", "breezy", "rippling"):
+            for ats in DISCOVER_ATS:
                 try:
                     jobs = FETCHERS[ats](slug)
                 except Exception:

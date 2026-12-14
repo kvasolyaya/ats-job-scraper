@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Probe public job-board feeds for 50 names
-        run: python3 ats_scraper.py --discover names.txt --chunk ${{ matrix.chunk }} --chunk-size 50 --out out
+        run: python3 ats_scraper.py --discover names.txt --ats personio,recruitee,teamtailor,smartrecruiters,breezy,rippling --chunk ${{ matrix.chunk }} --chunk-size 50 --out out
       - name: Save results
         run: |
           git config user.name "ats-scraper"
