@@ -1,15 +1,10 @@
 company,ats,slug,note
-SHIFT,ashby,shift,discovered 2026-12-11; 12 jobs; sample: Commercial Credit Analyst  | Sydney | Perth
-Constructor.io,ashby,constructor,discovered 2026-12-11; 38 jobs; sample: Technical Project Manager (AMER) | Remote | Remote - Mexico | Remote - Argentina | Remote - Uruguay | Remote - Colombia | Remote - AMER | Remote - Brazil | Remote - Paraguay
-Superchat,greenhouse,superchat,"discovered 2026-12-11; 15 jobs; sample: Customer Support Engineer (m/w/d) | Berlin, Berlin, Germany | Berlin"
-Planet Labs,greenhouse,planetlabs,"discovered 2026-12-11; 122 jobs; sample: Account Executive, Defence & Intelligence | Japan, Remote"
-bunch,ashby,bunch,discovered 2026-12-11; 28 jobs; sample: (Senior) Account Executive | Fund Administration | LUX | Luxembourg
-Kubermatic,ashby,kubermatic,"discovered 2026-12-11; 8 jobs; sample: Account Executive – Cloud Native & Kubernetes UK (f,m,d) | Remote CET ±4hrs"
-Adyen,greenhouse,adyen,discovered 2026-12-11; 239 jobs; sample: Account Manager | Shanghai
-fonio.ai,ashby,fonio,discovered 2026-12-11; 66 jobs; sample: Sales Development Representative (Netherlands)  | Barcelona | Vienna
-Buena,ashby,buena,discovered 2026-12-11; 25 jobs; sample: Product Manager (m/f/d) | Berlin
-Paddle,ashby,paddle,discovered 2026-12-11; 12 jobs; sample: Principal Support Operations Analyst | UK
-Docker,ashby,docker,"discovered 2026-12-11; 37 jobs; sample: Director, Partner Solution Engineer | Canada | United States"
-Vercel,greenhouse,vercel,"discovered 2026-12-11; 78 jobs; sample: Account Executive, Commercial | Remote - Germany"
-Chainguard,greenhouse,chainguard,discovered 2026-12-11; 100 jobs; sample: Account Executive  | India - Remote | Remote - India
-UpGuard,ashby,upguard,discovered 2026-12-11; 13 jobs; sample: Sales Development Representative (SDR) | Austin
+SHIFT,rippling,shift,"discovered 2026-12-14; 10 jobs; sample: Director, Project Management | Remote (United States)"
+Doodle,teamtailor,doodle,"discovered 2026-12-14; 7 jobs; sample: Senior Account Executive, London | London, United Kingdom"
+GlassDollar,personio,glassdollar,discovered 2026-12-14; 8 jobs; sample: Data Product Owner (m/f/d) | Berlin
+Sharpist,recruitee,sharpist,"discovered 2026-12-14; 5 jobs; sample: Enterprise Account Executive (m/f/x) | Berlin, Berlin, Germany"
+7Learnings,personio,7learnings,discovered 2026-12-14; 3 jobs; sample: Data Scientist - Remote Mexico (m/f/d) - New York Team | Mexico
+Capmo,personio,capmo,discovered 2026-12-14; 8 jobs; sample: (Senior) Customer Success Manager (m/w/*) | Munich
+bsport,teamtailor,bsport,"discovered 2026-12-14; 19 jobs; sample: Enterprise SDR-UKI & US Markets | Barcelona, Spain"
+Keepit,teamtailor,keepit,"discovered 2026-12-14; 9 jobs; sample: Junior Sales Development Representative (SDR) | Dallas, United States"
+HiBob,smartrecruiters,hibob,"discovered 2026-12-14; 1 jobs; sample: IT Assistant | London, England, GB"
