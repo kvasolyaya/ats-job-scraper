@@ -1,0 +1,22 @@
+name: Weekly open list
+on:
+  schedule:
+    - cron: "0 3 * * 1"   # Mondays, about 04:00 Berlin (GitHub may start late)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run scraper (all currently open jobs, state untouched)
+        run: python3 ats_scraper.py --weekly --state state/emitted-urls.txt --out out
+      - name: Save results
+        run: |
+          git config user.name "ats-scraper"
+          git config user.email "ats-scraper@users.noreply.github.com"
+          git add out
+          git commit -m "Weekly open list $(date -u +%F)" || echo "nothing new"
+          git pull --rebase origin main || true
+          git push

@@ -145,8 +145,203 @@ def fetch_workable(slug):
         ))
     return out
 
+
+# ---- additional ATS feeds (public, unauthenticated; added 2026-12-14) ----
+import xml.etree.ElementTree as ET
+
+def get_text(url, accept="*/*", data=None, headers=None):
+    h = {"User-Agent": UA, "Accept": accept}
+    h.update(headers or {})
+    req = urllib.request.Request(url, headers=h, data=data)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+def _strip_ns(tag):
+    return tag.split("}", 1)[-1]
+
+def title_wanted(title):
+    """Cheap title-only check, used to skip per-job detail calls for irrelevant roles."""
+    j = dict(title=title, location="", description="", company="", workplace="")
+    b, _ = bucket(j)
+    return b != "not_target_role"
+
+def fetch_personio(slug):
+    last = None
+    for host in (f"{slug}.jobs.personio.de", f"{slug}.jobs.personio.com"):
+        try:
+            xml = get_text(f"https://{host}/xml?language=en", "application/xml")
+            break
+        except (urllib.error.HTTPError, urllib.error.URLError) as e:
+            last = e
+    else:
+        raise last
+    root = ET.fromstring(xml)
+    out = []
+    for pos in root.iter("position"):
+        f = {_strip_ns(c.tag): (c.text or "").strip() for c in pos if len(c) == 0}
+        desc = []
+        for jd in pos.iter("jobDescription"):
+            nm = (jd.findtext("name") or "").strip()
+            desc.append(nm + "\n" + html_to_text(jd.findtext("value") or ""))
+        out.append(dict(
+            title=f.get("name", ""),
+            location=f.get("office", ""),
+            url=f"https://{host}/job/{f.get('id','')}",
+            posted=(f.get("createdAt") or "")[:10],
+            workplace=f.get("schedule", ""),
+            comp="",
+            description="\n\n".join(desc) + ("\nExperience: " + f["yearsOfExperience"] if f.get("yearsOfExperience") else ""),
+        ))
+    return out
+
+def fetch_recruitee(slug):
+    data = get_json(f"https://{slug}.recruitee.com/api/offers/")
+    out = []
+    for o in data.get("offers", []):
+        if o.get("status") not in (None, "published"):
+            continue
+        locs = [o.get("location", "")] + [l.get("location", "") for l in (o.get("locations") or []) if isinstance(l, dict)]
+        sal = o.get("salary") or {}
+        comp = f"{sal.get('min','')}-{sal.get('max','')} {sal.get('currency','')}".strip() if sal else ""
+        out.append(dict(
+            title=o.get("title", ""),
+            location=" | ".join(dict.fromkeys(l for l in locs if l)),
+            url=o.get("careers_url", ""),
+            posted=(o.get("published_at") or o.get("created_at") or "")[:10],
+            workplace="Remote" if (o.get("remote") or o.get("on_site") is False and o.get("hybrid") is False) else ("Hybrid" if o.get("hybrid") else ""),
+            comp=comp if comp != "-" else "",
+            description=html_to_text((o.get("description") or "") + "\n" + (o.get("requirements") or "")),
+        ))
+    return out
+
+def fetch_teamtailor(slug):
+    xml = get_text(f"https://{slug}.teamtailor.com/jobs.rss", "application/rss+xml")
+    root = ET.fromstring(xml)
+    out = []
+    for item in root.iter("item"):
+        f = {}
+        for c in item:
+            f.setdefault(_strip_ns(c.tag), (c.text or "").strip())
+        locs = [x.text.strip() for x in item.iter() if _strip_ns(x.tag) in ("city", "country", "name") and x.text and x.text.strip()
+                and _strip_ns(x.tag) != "name"]
+        out.append(dict(
+            title=f.get("title", ""),
+            location=", ".join(dict.fromkeys(locs)),
+            url=f.get("link", ""),
+            posted=_rfc_date(f.get("pubDate", "")),
+            workplace=f.get("remoteStatus", ""),
+            comp="",
+            description=html_to_text(f.get("description", "")),
+        ))
+    return out
+
+def _rfc_date(s):
+    try:
+        from email.utils import parsedate_to_datetime
+        return parsedate_to_datetime(s).date().isoformat()
+    except Exception:
+        return ""
+
+def fetch_smartrecruiters(slug):
+    items, off = [], 0
+    while True:
+        d = get_json(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100&offset={off}")
+        items += d.get("content", [])
+        off += 100
+        if off >= d.get("totalFound", 0) or not d.get("content"):
+            break
+        time.sleep(DELAY)
+    out = []
+    for p in items:
+        title = p.get("name", "")
+        loc = p.get("location") or {}
+        loc_s = ", ".join(x for x in (loc.get("city"), loc.get("region"), (loc.get("country") or "").upper()) if x)
+        desc = ""
+        if title_wanted(title):          # detail call only for roles we could want
+            try:
+                det = get_json(p.get("ref") or f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{p.get('id')}")
+                sec = (det.get("jobAd") or {}).get("sections") or {}
+                desc = "\n\n".join(html_to_text((v or {}).get("text", "")) for v in sec.values())
+                time.sleep(DELAY)
+            except Exception:
+                pass
+        out.append(dict(
+            title=title, location=loc_s + (" | Remote" if loc.get("remote") else ""),
+            url=f"https://jobs.smartrecruiters.com/{slug}/{p.get('id')}",
+            posted=(p.get("releasedDate") or "")[:10],
+            workplace="Remote" if loc.get("remote") else "", comp="", description=desc))
+    return out
+
+def fetch_breezy(slug):
+    data = get_json(f"https://{slug}.breezy.hr/json")
+    out = []
+    for j in data:
+        loc = j.get("location") or {}
+        out.append(dict(
+            title=j.get("name", ""),
+            location=loc.get("name", "") if isinstance(loc, dict) else str(loc),
+            url=j.get("url", ""),
+            posted=(j.get("published_date") or "")[:10],
+            workplace="Remote" if isinstance(loc, dict) and loc.get("is_remote") else "",
+            comp=(j.get("salary") or "") if isinstance(j.get("salary"), str) else "",
+            description=html_to_text(j.get("description", "")),
+        ))
+    return out
+
+def fetch_rippling(slug):
+    data = get_json(f"https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs")
+    out = []
+    for j in data:
+        wl = j.get("workLocation") or {}
+        url = j.get("url", "")
+        desc = ""
+        if title_wanted(j.get("name", "")) and j.get("uuid"):
+            try:
+                det = get_json(f"https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs/{j['uuid']}")
+                d = det.get("description")
+                desc = html_to_text(d if isinstance(d, str) else " ".join((d or {}).values()))
+                time.sleep(DELAY)
+            except Exception:
+                pass
+        out.append(dict(title=j.get("name", ""), location=wl.get("label", "") if isinstance(wl, dict) else str(wl),
+                        url=url, posted="", workplace="", comp="", description=desc))
+    return out
+
+def fetch_workday(slug):
+    """slug = tenant/wdN/site, e.g. acme/wd3/External. Public CXS endpoint behind every Workday career site."""
+    tenant, wd, site = slug.split("/")
+    base = f"https://{tenant}.{wd}.myworkdayjobs.com"
+    out, off = [], 0
+    while off < 2000:
+        body = json.dumps({"appliedFacets": {}, "limit": 20, "offset": off, "searchText": ""}).encode()
+        d = json.loads(get_text(f"{base}/wday/cxs/{tenant}/{site}/jobs", "application/json", body,
+                                {"Content-Type": "application/json"}))
+        posts = d.get("jobPostings", [])
+        for p in posts:
+            title = p.get("title", "")
+            desc, posted = "", ""
+            if title_wanted(title):
+                try:
+                    det = get_json(f"{base}/wday/cxs/{tenant}/{site}{p.get('externalPath','')}")
+                    info = det.get("jobPostingInfo", {})
+                    desc, posted = html_to_text(info.get("jobDescription", "")), (info.get("startDate") or "")[:10]
+                    time.sleep(DELAY)
+                except Exception:
+                    pass
+            out.append(dict(title=title, location=p.get("locationsText", ""),
+                            url=f"{base}/{site}{p.get('externalPath','')}", posted=posted,
+                            workplace="", comp="", description=desc))
+        off += 20
+        if not posts or off >= d.get("total", 0):
+            break
+        time.sleep(DELAY)
+    return out
+
 FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever,
-            "ashby": fetch_ashby, "workable": fetch_workable}
+            "ashby": fetch_ashby, "workable": fetch_workable,
+            "personio": fetch_personio, "recruitee": fetch_recruitee, "teamtailor": fetch_teamtailor,
+            "smartrecruiters": fetch_smartrecruiters, "breezy": fetch_breezy, "rippling": fetch_rippling,
+            "workday": fetch_workday}
 
 # ---------------------------------------------------------------- filters
 
@@ -188,7 +383,7 @@ INDUSTRY = RX(r"\bi-?gaming\b|\bcasino|\bsports?book|\bbetting\b|\bgambling\b|\b
 
 GERMAN_TITLE = RX(r"german|deutsch|\bdach\b|\(m/w/d\)|\bm/w/d\b")
 OTHER_LANG_TITLE = RX(r"\b(dutch|french|spanish|italian|polish|portuguese|swedish|danish|norwegian|finnish|czech|nordic|benelux)[- ]?(speaking|speaker|native)|\((dutch|french|spanish|italian|polish|portuguese)\)")
-OTHER_LANG_REQ = RX(r"(fluent|native|proficient|business[- ]level)[^.\n]{0,25}\b(dutch|french|spanish|italian|polish|portuguese|swedish|danish|norwegian|finnish|czech|russian|arabic)\b(?![^.\n]{0,40}(plus|bonus|nice to have|advantage))")
+OTHER_LANG_REQ = RX(r"(fluent|native|proficient|business[- ]level)[^.\n]{0,25}\b(dutch|french|spanish|italian|polish|portuguese|swedish|danish|norwegian|finnish|czech|arabic)\b(?![^.\n]{0,40}(plus|bonus|nice to have|advantage))")
 GERMAN_REQ = RX(r"(fluent|native|business[- ]fluent|excellent|proficien\w*|strong|full professional)[^.\n]{0,40}\bgerman\b|"
                 r"\bgerman\b[^.\n]{0,40}\b(required|is a must|mandatory|essential|c1|c2|native|fluent)|"
                 r"deutschkenntnisse|flie(ß|ss)end(e|es)? deutsch|\bdach (market|region|territory)")
@@ -272,8 +467,10 @@ def bucket(job):
         return ("europe_remote" if remote else "europe_onsite_other"), (EUROPE.search(where) or EUROPE.search(t)).group(0)
     if NON_EUROPE_ONLY.search(where) or NON_EUROPE_ONLY.search(t):
         # Location field says outside Europe; rescue if description says Europe hires are fine
-        if remote and re.search(r"(remote|hire|based)[^.\n]{0,60}\b(europe|emea)\b", desc, re.I):
-            return "location_unclear", "non-Europe location but text mentions Europe"
+        if re.search(r"(remote|hir\w+|based|located|work)[^.\n]{0,80}\b(europe|emea|eu|uk|germany|anywhere|worldwide)\b|"
+                     r"\b(europe|emea|anywhere|worldwide|global)\b[^.\n]{0,40}\bremote\b|work from anywhere|remote[- ](first )?(anywhere|worldwide|global)",
+                     where + " " + desc, re.I) and (remote or re.search(r"remote", desc[:3000], re.I)):
+            return "location_unclear", "non-Europe location but text says remote in Europe/anywhere (US/CA/UK company?)"
         return "outside_europe", (NON_EUROPE_ONLY.search(where) or NON_EUROPE_ONLY.search(t)).group(0)
     return "location_unclear", loc or "no location"
 
@@ -300,7 +497,7 @@ def main():
     ap.add_argument("--companies", default=os.path.join(HERE, "companies.csv"))
     ap.add_argument("--out", default=os.path.join(HERE, "out"))
     ap.add_argument("--seen", default=os.path.join(HERE, "..", "job-alerts", "seen-jobs.csv"))
-    ap.add_argument("--ats", default="greenhouse,lever,ashby,workable")
+    ap.add_argument("--ats", default=",".join(FETCHERS))
     ap.add_argument("--max-years", type=int, default=4, help="skip SDR/BDR postings asking more years than this")
     ap.add_argument("--state", default=os.path.join(HERE, "state", "emitted-urls.txt"),
                     help="URLs already written in earlier runs; only new ones are written (empty file = first run)")
@@ -309,6 +506,8 @@ def main():
     ap.add_argument("--discover", default="", help="CSV/txt of company names: probe slugs on the 4 ATS, write discovered-companies.csv, exit")
     ap.add_argument("--days", type=int, default=0,
                     help="only keep jobs posted in the last N days (0 = all). Jobs with no posted date are kept.")
+    ap.add_argument("--weekly", action="store_true",
+                    help="weekly open list: every currently open fitting job, ignoring the emitted-URL state; state is not changed")
     a = ap.parse_args()
 
     global MAX_YEARS
@@ -346,18 +545,19 @@ def main():
     emitted = set()
     if os.path.exists(a.state):
         emitted = {l.strip() for l in open(a.state, encoding="utf-8") if l.strip()}
-    fresh = [r for r in rows if r["url"].rstrip("/") not in emitted]
+    fresh = rows if a.weekly else [r for r in rows if r["url"].rstrip("/") not in emitted]
     rows_all = rows
     rows = fresh
     os.makedirs(os.path.dirname(a.state) or ".", exist_ok=True)
-    with open(a.state, "a", encoding="utf-8") as f:
-        for r in rows:
-            if r["bucket"] in WRITE:
-                f.write(r["url"].rstrip("/") + "\n")
+    if not a.weekly:
+        with open(a.state, "a", encoding="utf-8") as f:
+            for r in rows:
+                if r["bucket"] in WRITE:
+                    f.write(r["url"].rstrip("/") + "\n")
 
     os.makedirs(a.out, exist_ok=True)
     today = dt.date.today().isoformat()
-    out_csv = os.path.join(a.out, f"ats-jobs-{today}.csv")
+    out_csv = os.path.join(a.out, f"weekly-open-{today}.csv" if a.weekly else f"ats-jobs-{today}.csv")
     cols = ["bucket", "bucket_reason", "role_family", "seen_before", "company", "title", "location", "workplace",
             "comp", "url", "ats", "posted", "description"]
     keep = sorted((r for r in rows if r["bucket"] in WRITE),
@@ -376,7 +576,7 @@ def main():
     if errors:
         lines += ["", "## Failed boards"] + [f"- {n} ({a_}/{s}): {e}" for n, a_, s, e in errors]
     summary = "\n".join(lines) + "\n"
-    with open(os.path.join(a.out, f"summary-{today}.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(a.out, f"weekly-summary-{today}.md" if a.weekly else f"summary-{today}.md"), "w", encoding="utf-8") as f:
         f.write(summary)
     print(summary)
     print(f"Wrote {len(keep)} rows to {out_csv}")
@@ -409,7 +609,7 @@ def discover(path, outdir, chunk=-1, size=50):
     for i, name in enumerate(names, 1):
         hit = False
         for slug in slug_variants(name):
-            for ats in ("greenhouse", "ashby", "lever", "workable"):
+            for ats in ("greenhouse", "ashby", "lever", "workable", "personio", "recruitee", "teamtailor", "smartrecruiters", "breezy", "rippling"):
                 try:
                     jobs = FETCHERS[ats](slug)
                 except Exception:
