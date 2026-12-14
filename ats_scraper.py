@@ -400,7 +400,7 @@ EUROPE = RX(r"\b(europe|european|emea|\beu\b|cet|cest|uk|united kingdom|ireland|
             r"london|manchester|edinburgh|dublin|lviv|serbia|slovakia|slovenia|luxembourg|cyprus|malta)\b")
 GERMANY = RX(r"\b(germany|deutschland|berlin)\b")
 REMOTE = RX(r"\bremote\b|work from anywhere|distributed|home[- ]based")
-NON_EUROPE_ONLY = RX(r"\b(united states|usa|u\.s\.|us only|north america|americas|canada|toronto|new york|san francisco|"
+NON_EUROPE_ONLY = RX(r",\s*us\b|\bus\)|\b(united states|usa|u\.s\.|us only|indonesia|korea|vietnam|thailand|bangkok|north america|americas|canada|toronto|new york|san francisco|"
                      r"austin|chicago|boston|seattle|latam|brazil|mexico|apac|singapore|sydney|australia|india|bangalore|"
                      r"japan|tokyo|dubai|uae|israel|tel aviv|south africa|philippines|s[aã]o paulo|bogot[aá]|buenos aires|mumbai|manila)\b")
 
@@ -467,7 +467,7 @@ def bucket(job):
         return ("europe_remote" if remote else "europe_onsite_other"), (EUROPE.search(where) or EUROPE.search(t)).group(0)
     if NON_EUROPE_ONLY.search(where) or NON_EUROPE_ONLY.search(t):
         # Location field says outside Europe; rescue if description says Europe hires are fine
-        if re.search(r"(remote|hir\w+|based|located|work)[^.\n]{0,80}\b(europe|emea|eu|uk|germany|anywhere|worldwide)\b|"
+        if re.search(r"(hir\w+|candidates?|employees?|team members?|remote|work(ing)?)[^.\n]{0,50}\b(in|across|from|within|throughout)\s+(the\s+)?(europe|emea|eu|uk|germany|anywhere|worldwide)\b|"
                      r"\b(europe|emea|anywhere|worldwide|global)\b[^.\n]{0,40}\bremote\b|work from anywhere|remote[- ](first )?(anywhere|worldwide|global)",
                      where + " " + desc, re.I) and (remote or re.search(r"remote", desc[:3000], re.I)):
             return "location_unclear", "non-Europe location but text says remote in Europe/anywhere (US/CA/UK company?)"
