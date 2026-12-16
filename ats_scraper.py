@@ -474,6 +474,25 @@ def bucket(job):
         return "outside_europe", (NON_EUROPE_ONLY.search(where) or NON_EUROPE_ONLY.search(t)).group(0)
     return "location_unclear", loc or "no location"
 
+
+OFFICE_SIGNAL = RX(r"on-?site|in[- ]office|office presence|(?<!\w)hybrid(?! ways)|days? (a|per|each) week in|\d days? (a week )?in (the |our )?office|in office a minimum|relocat|must (be based|reside|live)|eligible to work|right to work|work authori[sz]ation|legally (authori[sz]ed|allowed|entitled)|authori[sz]ed to work|work permit|visa sponsorship|#li-(onsite|hybrid)")
+OK_REGION = RX(r"germany|berlin|emea|europe|global|anywhere|worldwide|remote job")
+
+def remote_check(job):
+    """Olya's rule (2026-12-16): remote + nothing in the text about office presence or work-authorization
+    wording = Matches. Returns (location_type, remote_check, note)."""
+    w = (job.get("workplace") or "").lower(); loc = job.get("location", ""); txt = job.get("description", "")
+    if "remote" in w or w == "fully" or re.search(r"\bremote\b", loc, re.I): lt = "Remote"
+    elif "hybrid" in w or re.search(r"#li-hybrid|hybrid schedule|hybrid role", txt, re.I): lt = "Hybrid"
+    elif w in ("onsite", "on-site") or re.search(r"#li-onsite|on-site role|onsite role", txt, re.I): lt = "On-site"
+    else: lt = "Unclear"
+    if lt in ("Hybrid", "On-site"): return lt, "Not remote", lt + " role"
+    if lt == "Unclear": return lt, "Unclear", "Workplace type not stated"
+    m = OFFICE_SIGNAL.search(txt)
+    if m: return lt, "Needs check", 'Text: "' + txt[max(0, m.start()-50):m.end()+50].replace("\n", " ").strip() + '"'
+    if not OK_REGION.search(loc): return lt, "Needs check", "Remote, but location limited to " + loc[:60] + "; text does not say Europe-wide"
+    return lt, "Matches", "Remote; no office or work-authorization wording in the text"
+
 ORDER = ["priority_germany_berlin", "europe_remote", "location_unclear", "gtm_engineer_maybe",
          "commission_only", "europe_onsite_other", "german_or_dach", "other_language_required", "too_experienced", "excluded_industry",
          "excluded_company", "outside_europe", "not_target_role"]
@@ -535,6 +554,7 @@ def main():
             j.update(company=name, ats=ats)
             b, why = bucket(j)
             j["bucket"], j["bucket_reason"] = b, why
+            j["location_type"], j["remote_check"], j["remote_note"] = remote_check(j)
             j["seen_before"] = "yes" if (j["url"].rstrip("/") in seen_urls or
                                         (name.lower(), j["title"].lower()) in seen_pairs) else ""
             rows.append(j)
@@ -560,7 +580,7 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     today = dt.date.today().isoformat()
     out_csv = os.path.join(a.out, f"weekly-open-{today}.csv" if a.weekly else f"ats-jobs-{today}.csv")
-    cols = ["bucket", "bucket_reason", "role_family", "seen_before", "company", "title", "location", "workplace",
+    cols = ["bucket", "bucket_reason", "role_family", "seen_before", "company", "title", "location", "location_type", "remote_check", "remote_note", "workplace",
             "comp", "url", "ats", "posted", "description"]
     keep = sorted((r for r in rows if r["bucket"] in WRITE),
                   key=lambda r: (ORDER.index(r["bucket"]), r["seen_before"], r["company"].lower()))
