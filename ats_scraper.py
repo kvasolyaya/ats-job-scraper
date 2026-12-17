@@ -358,13 +358,14 @@ JUNIOR_AECS = RX(r"\b(junior|jr\.?|associate|entry[- ]level|graduate|trainee)\b.
                  r"\b(account executive|sales executive|customer success)\b.*\b(junior|jr\.?|associate|entry[- ]level)\b")
 # 2026-12-12 scope widening (Olya): other roles her experience transfers to. Customer success, AE and BDM only when junior.
 ROLE_OPS = RX(r"business operations|\bbizops\b|sales operations|revenue operations|\brevops\b|gtm operations|go[- ]to[- ]market operations|"
-              r"sales enablement|operations (associate|analyst|coordinator|specialist)|growth operations")
-ROLE_SUPPORT = RX(r"customer support|support (specialist|agent|representative|associate|engineer)|customer care|customer experience (associate|specialist)|"
-                  r"technical support|customer service|onboarding specialist|implementation specialist")
+              r"sales enablement|(sales|revenue|business|deal|gtm|go[- ]to[- ]market|commercial|growth) operations (associate|analyst|coordinator|specialist)|growth operations")
+ROLE_SUPPORT = RX(r"customer support|support (specialist|agent|representative|associate)|customer care|customer experience (associate|specialist)|"
+                  r"customer service|onboarding specialist|implementation specialist")
+SUPPORT_TECH = RX(r"engineer|\bit support|\bl[23]\b|level [23]|technical support|helpdesk|help desk|sysadmin")
 ROLE_FOUNDERS = RX(r"founders?['’]?s? associate|founder['’]?s office|business associate|strategy (and|&) operations associate")
 # 2026-12-17 widening (Olya approved): sales/revenue ops, GTM and growth ops, onboarding/implementation, SDR enablement, partnerships (maybe-only)
 ROLE_GTM_OPS = RX(r"\bgtm (operations|ops|analyst|associate|specialist|coordinator)|growth (operations|ops|associate|analyst|specialist|coordinator)|"
-                  r"lead[- ]gen(eration)? (operations|ops|analyst|associate)|outbound (operations|ops)|demand generation (associate|specialist|coordinator)|marketing operations (associate|specialist|coordinator)")
+                  r"lead[- ]gen(eration)? (operations|ops|analyst|associate)|outbound (operations|ops)")
 ROLE_ONBOARD = RX(r"customer onboarding|onboarding (specialist|associate|coordinator|consultant|representative)|implementation (specialist|associate|coordinator|consultant|representative)|"
                   r"customer success (associate|specialist|representative|coordinator)|client onboarding")
 ROLE_ENABLE = RX(r"(sdr|bdr|sales) enablement|sales development (operations|enablement|coordinator)|sales (coordinator|support specialist|admin)")
@@ -434,7 +435,7 @@ def bucket(job):
         family = "junior_ae_cs"
     elif not is_sdr and not SENIOR_WORDS.search(t):
         if ROLE_OPS.search(t): family, is_sdr = "bizops", True
-        elif ROLE_SUPPORT.search(t): family, is_sdr = "support", True
+        elif ROLE_SUPPORT.search(t) and not SUPPORT_TECH.search(t): family, is_sdr = "support", True
         elif ROLE_FOUNDERS.search(t): family, is_sdr = "founders_associate", True
         elif ROLE_GTM_OPS.search(t): family, is_sdr = "gtm_growth", True
         elif ROLE_ONBOARD.search(t): family, is_sdr = "onboarding", True
