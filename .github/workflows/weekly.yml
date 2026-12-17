@@ -18,4 +18,5 @@ jobs:
           git config user.email "ats-scraper@users.noreply.github.com"
           git add out
           git commit -m "Weekly open list $(date -u +%F)" || echo "nothing new"
-          git push origin HEAD:${GITHUB_REF_NAME}
+          git pull --rebase origin main || true
+          git push
