@@ -362,6 +362,16 @@ ROLE_OPS = RX(r"business operations|\bbizops\b|sales operations|revenue operatio
 ROLE_SUPPORT = RX(r"customer support|support (specialist|agent|representative|associate|engineer)|customer care|customer experience (associate|specialist)|"
                   r"technical support|customer service|onboarding specialist|implementation specialist")
 ROLE_FOUNDERS = RX(r"founders?['’]?s? associate|founder['’]?s office|business associate|strategy (and|&) operations associate")
+# 2026-12-17 widening (Olya approved): sales/revenue ops, GTM and growth ops, onboarding/implementation, SDR enablement, partnerships (maybe-only)
+ROLE_GTM_OPS = RX(r"\bgtm (operations|ops|analyst|associate|specialist|coordinator)|growth (operations|ops|associate|analyst|specialist|coordinator)|"
+                  r"lead[- ]gen(eration)? (operations|ops|analyst|associate)|outbound (operations|ops)|demand generation (associate|specialist|coordinator)|marketing operations (associate|specialist|coordinator)")
+ROLE_ONBOARD = RX(r"customer onboarding|onboarding (specialist|associate|coordinator|consultant|representative)|implementation (specialist|associate|coordinator|consultant|representative)|"
+                  r"customer success (associate|specialist|representative|coordinator)|client onboarding")
+ROLE_ENABLE = RX(r"(sdr|bdr|sales) enablement|sales development (operations|enablement|coordinator)|sales (coordinator|support specialist|admin)")
+ROLE_PARTNER = RX(r"partnerships? (associate|coordinator|specialist|representative|development rep)|partner development rep|ecosystem (associate|specialist)")
+# non-sales families need skills she does not have: SQL, data modelling, Salesforce admin = NO unless the posting says they teach it
+TECH_REQ = RX(r"\bsql\b|data model(l)?ing|salesforce admin|salesforce certified|\bdbt\b|\bpython\b")
+TECH_TEACH = RX(r"(will teach|we(')?ll teach|training (is )?provided|learn (sql|on the job)|willing to learn|nice to have|a plus|bonus|preferred|not required|no experience)")
 ROLE_BDM = RX(r"business development (manager|executive|associate)|sales executive")
 SENIOR_WORDS = RX(r"\b(senior|sr\.?|lead|head|director|vp|principal|staff|chief|manager)\b")
 JUNIOR_WORDS = RX(r"\b(junior|jr\.?|associate|entry[- ]level|graduate|trainee)\b")
@@ -426,6 +436,10 @@ def bucket(job):
         if ROLE_OPS.search(t): family, is_sdr = "bizops", True
         elif ROLE_SUPPORT.search(t): family, is_sdr = "support", True
         elif ROLE_FOUNDERS.search(t): family, is_sdr = "founders_associate", True
+        elif ROLE_GTM_OPS.search(t): family, is_sdr = "gtm_growth", True
+        elif ROLE_ONBOARD.search(t): family, is_sdr = "onboarding", True
+        elif ROLE_ENABLE.search(t): family, is_sdr = "sdr_enablement", True
+        elif ROLE_PARTNER.search(t): family, is_sdr = "partnerships", True
     if not is_sdr and ROLE_BDM.search(t) and JUNIOR_WORDS.search(t) and not re.search(r"\b(senior|sr\.?|lead|head|director|vp|principal|chief)\b", t, re.I):
         family, is_sdr = "junior_bdm", True
     job["role_family"] = family
@@ -456,6 +470,10 @@ def bucket(job):
         y = min_years_required(desc)
         if y is not None and y > MAX_YEARS:
             return "too_experienced", f"asks {y}+ years"
+    if family in ("bizops", "gtm_growth", "sdr_enablement", "partnerships"):
+        for sent in re.split(r"(?<=[.!?\n])", desc):
+            if TECH_REQ.search(sent) and re.search(r"experience|proficien|knowledge|skills?|required|must|ability|familiar", sent, re.I) and not TECH_TEACH.search(sent):
+                return "required_tech_skills", sent.strip()[:120]
     if is_gtm and not is_sdr:
         return "gtm_engineer_maybe", "GTM engineer title"
 
@@ -494,7 +512,7 @@ def remote_check(job):
     return lt, "Matches", "Remote; no office or work-authorization wording in the text"
 
 ORDER = ["priority_germany_berlin", "europe_remote", "location_unclear", "gtm_engineer_maybe",
-         "commission_only", "europe_onsite_other", "german_or_dach", "other_language_required", "too_experienced", "excluded_industry",
+         "commission_only", "europe_onsite_other", "german_or_dach", "other_language_required", "too_experienced", "required_tech_skills", "excluded_industry",
          "excluded_company", "outside_europe", "not_target_role"]
 WRITE = set(ORDER) - {"not_target_role", "commission_only"}   # commission-only is a hard no for any role (Olya 2026-12-12): counted, never written   # irrelevant titles are counted, not written
 
