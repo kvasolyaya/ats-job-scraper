@@ -485,11 +485,7 @@ def bucket(job):
     if EUROPE.search(where) or EUROPE.search(t):
         return ("europe_remote" if remote else "europe_onsite_other"), (EUROPE.search(where) or EUROPE.search(t)).group(0)
     if NON_EUROPE_ONLY.search(where) or NON_EUROPE_ONLY.search(t):
-        # Location field says outside Europe; rescue if description says Europe hires are fine
-        if re.search(r"(hir\w+|candidates?|employees?|team members?|remote|work(ing)?)[^.\n]{0,50}\b(in|across|from|within|throughout)\s+(the\s+)?(europe|emea|eu|uk|germany|anywhere|worldwide)\b|"
-                     r"\b(europe|emea|anywhere|worldwide|global)\b[^.\n]{0,40}\bremote\b|work from anywhere|remote[- ](first )?(anywhere|worldwide|global)",
-                     where + " " + desc, re.I) and (remote or re.search(r"remote", desc[:3000], re.I)):
-            return "location_unclear", "non-Europe location but text says remote in Europe/anywhere (US/CA/UK company?)"
+        # Olya 2026-12-20: a non-European location field means outside Europe; no rescue from description text
         return "outside_europe", (NON_EUROPE_ONLY.search(where) or NON_EUROPE_ONLY.search(t)).group(0)
     return "location_unclear", loc or "no location"
 
