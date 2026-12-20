@@ -390,7 +390,7 @@ def min_years_required(desc):
             found.append(int(m.group(1)))
     return min(found) if found else None
 INDUSTRY = RX(r"\bi-?gaming\b|\bcasino|\bsports?book|\bbetting\b|\bgambling\b|\bcrypto|\bblockchain\b|\bweb3\b|"
-              r"\bdefi\b|\bnft\b|affiliate (marketing|network|program|manager)")
+              r"\bdefi\b|\bnft\b|\barbitrage\b|affiliate (marketing|network|program|manager)")
 
 GERMAN_TITLE = RX(r"german|deutsch|\bdach\b|\(m/w/d\)|\bm/w/d\b")
 OTHER_LANG_TITLE = RX(r"\b(dutch|french|spanish|italian|polish|portuguese|swedish|danish|norwegian|finnish|czech|nordic|benelux)[- ]?(speaking|speaker|native)|\((dutch|french|spanish|italian|polish|portuguese)\)")
