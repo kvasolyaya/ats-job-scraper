@@ -1,0 +1,1853 @@
+bucket,bucket_reason,role_family,seen_before,company,title,location,location_type,remote_check,remote_note,workplace,comp,url,ats,posted,description
+priority_germany_berlin,Berlin,founders_associate,,Clera,Founder's Associate (Ops),Berlin,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/Clera/264a33b7-5452-4a1c-b040-78a9e3fcad73,ashby,2026-12-19,"ABOUT THE ROLE
+
+Join the go-to-market and operations teams at an AI-powered procurement software company. You will turn business needs into practical internal tools and automations, helping teams reduce manual work and move faster.
+
+
+WHAT YOU'LL DO
+
+ - Translate requests from sales, business development, and deployment teams into working tools and automations.
+
+ - Identify repetitive processes across the company and automate them proactively.
+
+ - Scope, build, test, and ship software independently using AI coding tools.
+
+ - Move between projects such as reporting automations and internal sales tools.
+
+ - Prioritize work that unblocks the business and communicate trade-offs to stakeholders.
+
+ - Document solutions so teammates can use and maintain them.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Up to two years of professional experience, or a recent graduate.
+
+ - Demonstrated ability to deliver working software independently with AI coding tools.
+
+ - Experience building end-to-end internal tools and automations, including scoping, implementation, testing, and shipping.
+
+ - Experience automating recurring manual workflows through code and delivering solutions across teams or stakeholders.
+
+ - Ability to document software for usability and maintainability.
+
+ - Fluent English; German is a plus.
+
+ - Interest in commercial and operational workflows; procurement experience is not specified as a requirement.
+
+
+COMPENSATION & BENEFITS
+
+Competitive salary and meaningful equity are offered. Visa sponsorship is not available.
+
+
+LOCATION
+
+On-site in Berlin, Germany."
+priority_germany_berlin,Berlin,support,,Lyceum,"Customer Support, GPU Infrastructure",Zürich | Berlin,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/lyceum/3ff37f5e-396b-46ee-9b60-4d1208e13bfe,ashby,2026-11-30,"Level: Mid · Location: Zürich or Berlin
+
+
+YOUR MISSION
+
+You will be the first technical point of contact for customers running on Lyceum's GPU infrastructure. When a machine goes down or a workload misbehaves, you find out why, fix what you can, coordinate the rest with our engineers and data-centre partners, and keep the customer informed until it is solved.
+
+
+YOUR FOCUS
+
+Customer support: Answer technical questions and incidents from GPU and VM customers, mainly via chat, during European business hours.
+
+Troubleshooting: Investigate issues using logs, SSH and monitoring, and identify root causes.
+
+Coordination: Escalate to engineering or data-centre staff when needed and own the communication with the customer.
+
+Monitoring: Keep an eye on fleet health and react to alerts before customers notice.
+
+Runbooks: Document recurring issues and turn them into runbooks and improvements.
+
+
+YOUR KPIS
+
+ - First response time and time to resolution
+
+ - Share of tickets solved without engineering escalation
+
+ - Customer satisfaction with support
+
+ - Automations and runbooks created for recurring issues
+
+
+YOUR PROFILE
+
+We consider candidates from diverse backgrounds, with a deep love for technical challenges and the desire to take on ownership beyond what's reasonably expected.
+
+Requirements
+
+ - Experience in technical support, SRE, system administration or a NOC role
+
+ - Strong Linux skills: logs, SSH, basic networking
+
+ - Understanding of VMs and basic GPU setups (drivers, CUDA)
+
+ - A structured approach to troubleshooting
+
+ - Clear written English; you stay calm with frustrated customers
+
+Nice to have
+
+ - Experience at a hosting, cloud or GPU provider
+
+ - Kubernetes basics
+
+ - Scripting in Bash or Python
+
+ - German
+
+
+WHY US?
+
+ - Outstanding team: Work with some of the best engineers in the world, coming from hedge funds, big tech, AI startups and top universities
+
+ - Once in a lifetime opportunity: Early-stage company in the fastest-growing market in the world
+
+ - Ownership: Shape how European AI companies access GPU compute
+
+ - European mission: Build sovereign AI infrastructure for the next generation of deep-tech"
+location_unclear,Lille,support,,Alma,Customer Care Officer,Lille,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/alma/3ad8986c-69fa-40b5-913b-5bafbd0c3876,ashby,2026-11-12,"ABOUT ALMA
+
+At Alma, we believe that commerce should be balanced and sustainable.
+
+Our mission is to put finance back where it belongs: at the service of merchants and consumers.
+
+We build Buy Now Pay Later solutions that help merchants increase sales while enabling consumers to manage their budget responsibly.
+
+Today:
+
+ - 25,000+ active merchants
+
+ - 10 million consumers served
+
+ - 4.8/5 on Trustpilot
+
+Our team has grown from 2 to more than 350 people and we continue to expand across Europe.
+
+
+ABOUT THE ROLE
+
+As a Customer Care Officer, you will play a key role in ensuring a smooth and reliable experience for both merchants and consumers using Alma.
+
+You will support users, resolve complex requests and contribute to improving our operational processes.
+
+This role is based in Lille, with 2 days of remote work per week.
+
+Occasional weekend shifts may be required (approximately twice per quarter).
+
+Your main responsibilities will include:
+
+
+CUSTOMER & MERCHANT SUPPORT
+
+ - Handle complex requests from merchants and consumers via email and phone
+
+ - Guide users in the use of Alma’s payment solutions
+
+ - Provide clear and helpful responses while ensuring a high level of customer satisfaction
+
+
+OPERATIONS & PROCESS MANAGEMENT
+
+ - Manage debt collection actions and follow up on payment delays
+
+ - Ensure smooth onboarding of new merchants and help them implement the Alma solution
+
+ - Monitor cases and ensure issues are resolved efficiently
+
+
+CONTINUOUS IMPROVEMENT
+
+ - Identify recurring issues and share insights to improve processes and tools
+
+ - Contribute to quality reviews and operational improvements
+
+ - Support the onboarding and training of new team members as the team grows
+
+
+ABOUT YOU
+
+You would be a great fit if you:
+
+ - Have strong written and verbal communication skills in French and English
+
+ - Are customer-oriented, empathetic and solution-driven
+
+ - Are organized and rigorous in your work
+
+ - Are autonomous and resourceful when solving problems
+
+ - Are comfortable working in a fast-growing environment
+
+A first experience in customer support, operations or similar roles is a plus.
+
+
+WHY JOIN ALMA
+
+ - Offices in Paris (10th arrondissement) and Lille – Euratechnologies
+
+ - Health insurance fully covered for you and your family
+
+ - Meal vouchers (Swile)
+
+ - Sustainable mobility package
+
+ - Choice of laptop (Mac or Windows)
+
+ - Regular team events and internal talks
+
+
+RECRUITMENT PROCESS
+
+The process includes:
+
+ 1. Introductory interview with Talent Acquisition
+
+ 2. Online test
+
+ 3. Interview with the Team Lead or Operations Manager
+
+ 4. Team fit discussion with members of the Operation teams"
+location_unclear,Lille,support,,Alma,Customer Care Officer - Wednesday to Sunday ,Lille,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/alma/6afdfc2c-484d-4c26-a1ee-8b2ac6f4b9a9,ashby,2026-11-12,"ABOUT ALMA
+
+At Alma, we believe that commerce should be balanced and sustainable.
+
+Our mission is to put finance back where it belongs: at the service of merchants and consumers.
+
+We build Buy Now Pay Later solutions that help merchants increase sales while enabling consumers to manage their budget responsibly.
+
+Today:
+
+ - 25,000+ active merchants
+
+ - 10 million consumers served
+
+ - 4.8/5 on Trustpilot
+
+Our team has grown from 2 to more than 350 people and we continue to expand across Europe.
+
+
+ABOUT THE ROLE
+
+As a Customer Care Officer, you will play a key role in ensuring a smooth and reliable experience for both merchants and consumers using Alma.
+
+You will support users, resolve complex requests and contribute to improving our operational processes.
+
+This role is based in Lille, with 2 days of remote work per week. You will be scheduled to work 12:00 PM to 8:00 PM, from Wednesday through Sunday.
+
+Your main responsibilities will include:
+
+
+CUSTOMER & MERCHANT SUPPORT
+
+ - Handle complex requests from merchants and consumers via email and phone
+
+ - Guide users in the use of Alma’s payment solutions
+
+ - Provide clear and helpful responses while ensuring a high level of customer satisfaction
+
+
+OPERATIONS & PROCESS MANAGEMENT
+
+ - Manage debt collection actions and follow up on payment delays
+
+ - Ensure smooth onboarding of new merchants and help them implement the Alma solution
+
+ - Monitor cases and ensure issues are resolved efficiently
+
+
+CONTINUOUS IMPROVEMENT
+
+ - Identify recurring issues and share insights to improve processes and tools
+
+ - Contribute to quality reviews and operational improvements
+
+ - Support the onboarding and training of new team members as the team grows
+
+
+ABOUT YOU
+
+You would be a great fit if you:
+
+ - Have strong written and verbal communication skills in French and English
+
+ - Are customer-oriented, empathetic and solution-driven
+
+ - Are organized and rigorous in your work
+
+ - Are autonomous and resourceful when solving problems
+
+ - Are comfortable working in a fast-growing environment
+
+A first experience in customer support, operations or similar roles is a plus.
+
+
+WHY JOIN ALMA
+
+ - Offices in Paris (10th arrondissement) and Lille – Euratechnologies
+
+ - Health insurance fully covered for you and your family
+
+ - Meal vouchers (Swile)
+
+ - Sustainable mobility package
+
+ - Choice of laptop (Mac or Windows)
+
+ - Regular team events and internal talks
+
+
+RECRUITMENT PROCESS
+
+The process includes:
+
+ 1. Introductory interview with Talent Acquisition
+
+ 2. Online test
+
+ 3. Interview with the Team Lead or Operations Manager
+
+ 4. Team fit discussion with members of the Operation teams"
+location_unclear,Fort Wayne,support,,Clera,"Customer Service Representative, Level 1",Fort Wayne,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/Clera/a860a3ba-e26d-4746-a6b4-a5ad9b38a709,ashby,2026-12-19,"ABOUT THE ROLE
+
+Join a two-person customer service team at a manufacturing company, working across customer communications and operations. You will help ensure orders are accurate, customers stay informed, and fulfillment issues are addressed promptly.
+
+
+WHAT YOU'LL DO
+
+ - Validate purchase orders for pricing, terms, part numbers, and shipping details before entering them into the ERP system.
+
+ - Manage a shared daily workload of 50 to 75 emails, 25 to 30 calls, and approximately 50 orders.
+
+ - Track orders, coordinate deliveries, and update customers on status and timelines.
+
+ - Administer customer portals, generate shipping labels, and prepare advance shipping notices.
+
+ - Prepare pro forma and commercial invoices and Shipper's Letters of Instruction using established templates.
+
+ - Invoice daily shipments, maintain organized order files, and promptly escalate production, purchasing, or sales issues.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Customer service experience, with around two years in a manufacturing or production environment preferred.
+
+ - Experience entering purchase orders into an ERP system with careful attention to pricing, terms, part numbers, and ship-to details.
+
+ - High school diploma or equivalent.
+
+ - Ability to prioritize high-volume email, call, and order workloads, follow written procedures, and escalate issues promptly.
+
+ - Experience tracking orders, coordinating deliveries, preparing invoices and shipping documents from templates, and working across departments.
+
+ - ERP experience preferred, especially with MaxERP, along with the ability to learn customer portals.
+
+
+COMPENSATION & BENEFITS
+
+Pay starts at $20 per hour, with flexibility based on qualifications and experience. Gain-sharing bonus eligibility begins after 90 days. Benefits include medical and dental coverage, prescription reimbursement, and a 401(k).
+
+
+LOCATION
+
+On-site in Fort Wayne, Indiana. The regular schedule is 8:00 a.m. to 5:00 p.m., with occasional overtime."
+location_unclear,"Beijing, China | China - Beijing Office",onboarding,,Hudl,Implementation Consultant,"Beijing, China | China - Beijing Office",Unclear,Unclear,Workplace type not stated,,,https://job-boards.greenhouse.io/hudl/jobs/8493540,greenhouse,2026-12-16,"At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and our employees feel it—their votes helped us become one of the Top 100 Inspiring Workplaces .
+
+We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That’s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more.
+
+Ready to join us?
+
+ Your Role 
+
+ We’re looking for an Implementation Consultant to help enhance our training efforts across our suite of products. We need someone who’s passionate about our customers getting the most out of their subscriptions. As an Implementation Consultant you’ll be focused on our key professional customers across China acting as a subject matter expert for our Analysis products like Sportscode to level up users. 
+
+ In this position, you’ll:
+
+- Be a strong communicator . You’ll constantly push for alignment between the Sales team and customers on both short and long term goals. 
+
+- Educate customers . You’ll take the initiative to understand a customer’s workflows and work with coaches, analysts and key stakeholders across the club to build the habits and mindset that help them grow with our products.
+
+- Be the voice of the customers . You’ll understand the needs of our elite customers, provide product feedback directly to our team, and work closely with customers to exceed their expectations.
+
+- Collaborate. You’ll work closely with Support, Sales and Education in order to surface customer insights and execute on the strategy for customer training and onboarding. 
+
+ For this role, we’re considering candidates based in Beijing, China. However, you will be hired as a Remote employee. 
+
+ Must-Haves 
+
+- Industry Experience. You understand the ins and outs of the Pro Suite, making it easy to train our customers and help them get the most out of their subscriptions. You’re motivated to learn more about our product suite. 
+
+- Customer-facing experience. You have experience working closely with customers, including training and educating them. You're patient and a clear communicator, and enjoy helping people at different levels grow their way of working.
+
+- Goal oriented. You are motivated by improving the customer experience. 
+
+- Driven . Your to-do list is no match for your tireless work ethic.
+
+- Team player. You thrive in dynamic environments, remain flexible with schedules and communication, and actively partner with product teams to advocate for customer needs and share insights.
+
+- A problem-solver . Your eye for details helps you identify, analyse and solve challenging problems.
+
+- Flexible on travel. You're happy to travel within China for on-site training with our clients.
+
+- Multilingual. You are fluent in English and Mandarin, other languages are a plus.
+
+ Nice-to-Haves 
+
+- Data or Sports Science experience . You demonstrate Analytics Skills preferably in a Sports context, such as Python / R, Tableau and hands-on GPS tracking, from set-up through to data interpretation.
+
+- Product development. You’ve influenced or supported product development in SaaS for sports.
+
+- AI-savvy. You've used AI tools (e.g. Claude, ChatGPT) in your work and enjoy finding ways to make training and coaching faster and more effective.
+
+ Our Role 
+
+- Champion work-life harmony . We’ll give you the flexibility you need in your work life (e.g., flexible vacation time above any required statutory leave, company-wide holidays and timeout (meeting-free) days, remote work options and more) so you can enjoy your personal life too.
+
+- Guarantee autonomy . We have an open, honest culture and we trust our people from day one. Your team will support you, but you’ll own your work and have the agency to try new ideas.
+
+- Encourage career growth. We’re lifelong learners who encourage professional development. We’ll give you tons of resources and opportunities to keep growing.
+
+- Provide an environment to help you succeed . We've invested in our offices, designing incredible spaces with our employees in mind. But whether you’re at the office or working remotely, we’ll provide you the tech you need to do your best work.
+
+- Support your wellbeing. Depending on location, we offer medical and retirement benefits for employees—but no matter where you’re located, we have resources like our Employee Assistance Program and employee resource groups to support your mental health.
+
+ Compensation
+ The base salary range for this role is displayed below— starting salaries will typically fall near the middle of this range. 
+
+ We make compensation decisions based on an individual's experience, skills and education in line with our internal pay equity practices.
+
+ Base Salary Range
+ ¥250,000 — ¥350,000 CNY 
+
+ Privacy Policy 
+
+ Hudl Applicant and Candidate Privacy Policy"
+location_unclear,Zürich,founders_associate,,Lyceum,Technical Founder Associate to the CTO,Zürich,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/lyceum/5376e803-e409-4580-a1b7-1c2551f7d19d,ashby,2026-12-07,"The Role
+As Technical Founders Associate in our office in Zurich, you'll be the right hand of our CTO, Max. You run the daily business of the CTO office, own strategic projects from start to finish, drive the first round of our technical hiring, and bridge technology and business. This is a true zero-to-one mandate.
+Whether you come from computer science or business, you combine strong tech understanding with real commercial thinking. You won't be writing production code, but you'll understand our product and infrastructure well, be a trusted counterpart for our engineers, and know what technical decisions mean for the business.
+
+What You'll Do
+
+ - CTO Office & Executive Support
+   
+   - Manage our CTO's priorities so his time goes to what matters most
+   
+   - Prepare briefing documents and agendas for important meetings and make sure every action item gets followed up
+
+ - Technical Hiring
+   
+   - Run first-round calls with engineering candidates and coordinate the interview process with our team
+
+ - Strategic Projects
+   
+   - Take full ownership of critical projects, from deep dives into emerging tech trends to board-level material
+   
+   - Evaluate and drive strategic technical partnerships that keep us at the forefront of AI infrastructure
+
+ - Tech x Business
+   
+   - Translate technical topics into commercial decisions and clear stories for customers, partners and investors
+   
+   - Support pricing, product and go-to-market questions with a technical angle
+   
+   - Build the processes the CTO office and engineering team need to scale
+
+What We're Looking For
+
+ - Studies (preferably Master level) or a degree in computer science or a related technical field, OR in business, economics or management with a strong understanding of technology
+
+ - Very good commercial understanding: you think in business impact, not just technology
+
+ - Real curiosity for tech: you can follow and discuss AI and infrastructure topics with engineers
+
+ - First practical experience in a fast-paced environment such as a startup, consulting or VC
+
+ - Builder's mindset: you take high ownership and enjoy building processes from scratch
+
+ - Hustle & execution: you're pragmatic and move fast without losing sight of quality – a ""get shit done"" mentality is essential
+
+ - Organizational talent: you stay calm under pressure and work in a highly structured and precise way
+
+ - Communication: excellent written and verbal English, German is a plus
+
+Bonus Points
+
+ - Exposure to AI, cloud or GPU infrastructure
+
+ - You've built something yourself: a side project, student initiative or venture
+
+
+WHY US?
+
+ - Outstanding team: Work with some of the best engineers in the world, coming from hedge funds, big tech, AI startups and top universities
+
+ - Once in a lifetime opportunity: Early-stage company in the fastest-growing market in the world
+
+ - Ownership: Shape how European AI companies access GPU compute
+
+ - European mission: Build sovereign AI infrastructure for the next generation of deep-tech"
+location_unclear,Remote,bizops,,OpenSesame,Sales Operations Internship - Summer 2027,Remote,Remote,Needs check,"Remote, but location limited to Remote; text does not say Europe-wide",,,https://boards.greenhouse.io/opensesame/jobs/8417908?gh_jid=8417908,greenhouse,2026-11-25,"About OpenSesame 
+
+ OpenSesame is the trusted partner for Workforce Reinvention in the age of AI. OpenSesame delivers integrated software, curated and customizable content, and expert services – embedded into existing learning, HR, and work systems – to help organizations expand their human+AI potential and thrive through change.
+
+ Learn more: www.opensesame.com/about 
+
+ Internship Overview 
+
+ OpenSesame seeks passionate, driven students and new graduates who already use AI to build and solve problems to join our paid summer internship program. You'll gain hands-on experience at a fast-growing, remote-first B2B SaaS company developing AI-powered products that help organizations upskill their people and fuel long-term growth.
+
+ As a Sales Operations Intern, you'll become an integral part of our team, working on impactful projects that enhance OpenSesame's sales processes and drive growth. You'll gain hands-on experience in sales analytics, process optimization, and system management while collaborating across departments and engaging with our leadership team.
+
+ AI is how we work here, not a side topic. You'll have access to AI tools, including Claude, and we'll encourage you to use them to research, prototype, analyze, and build. You'll explore how AI and data can improve sales processes, data quality, and customer outcomes, and see how process design and AI innovation combine to make a sales team more effective.
+
+ Intern AI Hackathon 
+
+ As part of your internship you will have the opportunity to participate in our first intern AI hackathon this summer. You'll team up with interns from other departments to pitch, build with AI, and present a working product idea that improves how OpenSesame works or serves customers.
+
+ About the Sales Operations Team 
+
+ At OpenSesame, our Sales Operations Team is the engine that powers our sales success! We're experts at streamlining processes, diving into data, and crafting innovative strategies that elevate sales performance and efficiency.
+
+ With a focus on problem-solving, data-driven insights, and seamless cross-functional collaboration, we ensure every move aligns with our ambitious business goals. Guided by data and AI-driven insights, we keep improving how we work. Join our dynamic team to lead innovation, drive continuous improvement, and play a pivotal role in shaping the growth and success of OpenSesame!
+
+ Performance Objectives 
+
+ By 2 Weeks 
+
+- Gain a comprehensive understanding of OpenSesame's sales operations processes and tools.
+
+- Get set up with our internal AI tools and learn how the team uses them day to day.
+
+- Assist with things like creating and documenting scalable and repeatable sales processes.
+
+- Start improving data quality and integrity across systems used by sales and customer success teams.
+
+ By 30 Days 
+
+- Support teams like Account Executives, Customer Success Managers, and Sales Managers with process documentation and error resolution.
+
+- Assist with things like order management verification and system migrations to ensure smooth transitions.
+
+- Use AI tools, including Claude, to analyze data, identify trends, and suggest areas for improvement in sales operations.
+
+- Join the intern hackathon team and build a working prototype (see above).
+
+- Learn more about our organization-wide training program, OpenSesame Qualified.
+
+ By 60 Days 
+
+- Establish yourself as a reliable resource for teams like Sales Leadership, Order Fulfillment, Partners, Business Intelligence, and Finance.
+
+- Lead a small project to develop tools, including AI-powered ones, that support self-reflection and development for the sales team.
+
+- Conduct training sessions on topics like leveraging data insights and AI tools, refining sales processes, and using tools effectively.
+
+ Not selected for this role? You’re still in the running. We’ll review your application for alignment with our other open internships. If we see a potential fit, we’ll reach out to you directly.
+
+ Application and Creative Project 
+
+ Before you start, check out our Creative Project guide . It walks through what we're looking for below in more detail.
+
+ As part of your application, you are required to submit a creative project that helps us get to know you beyond your resume. You’re encouraged to choose any format that best represents you. For example, a short video (under 5 minutes), slide deck, vision board, Miro board , or another medium that showcases your ideas and personality. Applications without an accessible link will not be reviewed.
+
+ We care more about your curiosity and how you think than a polished result, so don't let your experience stop you from applying.
+
+ You can present however works best for you: talk us through your ideas, share slides, walk through a demo, or use whatever format you like. How you show it is up to you. In your creative project, please cover: 
+
+- How do you see OpenSesame fitting into your career journey or long-term goals?
+
+- What strengths, skills, or perspectives do you bring to OpenSesame to make an impact and contribute to our mission?
+
+- Show us something you've built with AI. What problem did you solve, and what excites you about where AI is taking learning and work?
+
+- Haven't built anything with AI yet? Make something today! Try an AI tool, experiment with a new idea, and show us or walk us through how you did it.
+
+- Feel free to share something from your personal life, work, school, or anywhere else. Share whatever feels right to you.
+
+ We're drawn to curiosity, creativity, growth mindset and authentic expression. Keep it concise and focused. 
+
+ Additional Program Details 
+
+ Application closes: Sunday, February 14th, 2027
+
+ Program dates: Anticipated start June 17, 2027 through August 28th, 2027. We can adjust up to two weeks earlier for students returning to school before the program concludes.
+
+ Commitment: Full-time (40 hours/week)
+
+ Eligibility and location: Must be a current student enrolled in a college/university program or have graduated within the past 12 months (undergraduate, postgraduate, or associate programs accepted). This position is fully remote and can be based anywhere in the U.S.
+
+ Compensation: $20 an hour
+
+ Equipment: Interns must have a personal computer with specs suitable for the work and access to consistent high-speed internet during working hours.
+
+ Opportunities and expectations: OpenSesame's internship program is immersive and growth-focused, pairing each intern with a dedicated mentor and offering meaningful, hands-on projects that make an impact. You'll also take part in professional development sessions, networking opportunities, the intern hackathon, and book club discussions, receive volunteer time off to give back to your community, and gain full access to our course catalog for your own learning and development.
+
+ Interview process: After the application review, selected candidates will be invited to a virtual OpenSesame webinar to learn more about our company, culture, and internship program. Following the event, selected candidates will move forward to interviews with the hiring manager and team for the department they're being considered for.
+
+ Equal Employment Opportunity: OpenSesame is an Equal Employment Opportunity and Affirmative Action employer that values and welcomes diversity. We do not discriminate on the basis of various legally protected characteristics, including criminal history, and strive to provide reasonable accommodations to qualified individuals with disabilities. We prioritize safety and security and may use your information accordingly, and you can contact us for assistance or accommodations during the job application process.
+
+ CPRA (California candidates): When you submit your application, OpenSesame may collect and use your personal information in accordance with our privacy policy and the CPRA. This may include personal details and employment history, and will only be used for employment-related purposes. We may share this information with third-party service providers, but we will not sell it to third parties. If you have any questions or concerns, please contact us, and for more information on your rights under the CPRA, refer to our privacy policy or the California Attorney General's website."
+europe_onsite_other,Barcelona,support,,Amenitiz,Customer Care Specialist - Marché Français,Barcelona,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/fabfe07c-a7e2-4ead-b041-58a52a1e6b69,ashby,2026-11-09,"À propos du poste
+
+En tant que Customer Care Specialist chez Amenitiz, tu es le point de contact principal de nos clients, des hôteliers indépendants et propriétaires qui utilisent notre plateforme au quotidien pour gérer leur activité. Ton rôle consiste à résoudre les problèmes efficacement, tu aides les clients à gagner en confiance sur le produit et tu fais en sorte que chaque échange leur permette d'aller plus loin avec Amenitiz.
+
+On cherche une personne qui sait allier empathie client et rigueur dans la résolution de problèmes. Tu ne te contentes pas de répondre à des tickets, tu aides les hôteliers à devenir autonomes sur un produit qui améliore concrètement leur façon de travailler.
+
+Tes missions
+
+ - Assurer un support de haute qualité sur le chat, le téléphone et l'email, en garantissant une assistance rapide et efficace
+
+ - Accompagner les clients dans la prise en main de la plateforme et renforcer leur connaissance du produit, pour les rendre plus autonomes au quotidien
+
+ - Diagnostiquer et résoudre les problèmes techniques de façon structurée et efficace, en sollicitant les équipes Produit et Ingénierie quand c'est nécessaire
+
+ - Construire une relation de confiance avec les clients pour les satisfaire et les fidéliser durablement
+
+ - Écouter activement et adapter sa communication selon le profil de chaque client et son degré d'aisance avec l'outil
+
+ - Suivre les retours clients pour identifier les problèmes récurrents et contribuer à l'amélioration continue du support
+
+ - Collaborer de manière transverse avec les équipes Produit, Ingénierie et Customer Success pour résoudre les cas complexes et assurer le suivi des retours clients
+
+ - Se tenir informé(e) des nouvelles fonctionnalités et mises à jour produit pour accompagner au mieux les clients
+
+Ton profil
+
+ - Français natif + un anglais courant, écrit et parlé
+
+ - Parler une autre langue est un plus, l'espagnol en particulier
+
+ - Au moins un an d'expérience en support ou service client (chat, téléphone ou email)
+
+ - Une forte orientation client, et une communication qui s'adapte facilement à chaque profil et à chaque situation
+
+ - Un vrai sens de la résolution de problèmes : structuré(e), créatif(ve) quand il le faut, et capable de garder son calme sous pression
+
+ - Empathique et attentif(ve), avec une réelle capacité d'écoute au-delà de la simple réponse
+
+ - Organisé(e) et proactif(ve), capable de suivre plusieurs dossiers à la fois sans perdre en qualité
+
+ - Autonome, tout en sachant collaborer efficacement avec différentes équipes
+
+Ce que nous offrons
+
+ - Un salaire attractif, complété par des primes liées à ta performance
+
+ - Une participation au capital de l'entreprise, acquise progressivement, avec une part croissante au fil du temps
+
+ - Mutuelle santé privée
+
+ - Des avantages flexibles pour économiser sur les repas, la garde d'enfants, les transports ou encore la formation, grâce à une rémunération sur-mesure
+
+ - La possibilité de débloquer ton salaire à tout moment, plus besoin d'attendre la fin du mois
+
+ - Un livre de ton choix offert, et l'accès à une bibliothèque partagée avec toute l'équipe
+
+ - Une équipe internationale de plus de 35 nationalités, au cœur de l'une des capitales tech d'Europe
+
+#LI-LD1"
+europe_onsite_other,Barcelona,support,,Amenitiz,Customer Care Specialist – Marché français | Basé à Barcelone (relocation incluse),Barcelona | Paris | Marseille | Toulouse | Nice | Lyon | Strasbourg | Montpellier | Bordeaux | Lille,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/277ce1b6-1b40-4e74-a343-e840f412ee49,ashby,2026-11-17,"À propos du poste
+
+Ce poste est basé dans nos bureaux de Barcelone, et on t'accompagne dans ton déménagement grâce à un package de relocation.
+
+En tant que Customer Care Specialist, tu es le point de contact principal de nos clients francophones : des hôteliers indépendants et propriétaires qui utilisent notre plateforme au quotidien pour gérer leur activité. Ton rôle consiste à résoudre leurs problèmes efficacement, à les aider à gagner en confiance sur le produit et à faire en sorte que chaque échange leur permette d'aller plus loin avec Amenitiz.
+
+On cherche une personne qui sait allier empathie client et rigueur dans la résolution de problèmes. Tu ne te contentes pas de répondre à des tickets : tu aides les hôteliers à devenir autonomes sur un produit qui améliore concrètement leur façon de travailler.
+
+Tes missions
+
+ - Assurer un support de haute qualité sur le chat, le téléphone et l'email, en garantissant une assistance rapide et efficace
+
+ - Accompagner les clients dans la prise en main de la plateforme et renforcer leur connaissance du produit, pour les rendre plus autonomes au quotidien
+
+ - Diagnostiquer et résoudre les problèmes techniques de façon structurée et efficace, en sollicitant les équipes Produit et Ingénierie quand c'est nécessaire
+
+ - Construire une relation de confiance avec les clients pour les satisfaire et les fidéliser durablement
+
+ - Écouter activement et adapter ta communication selon le profil de chaque client et son degré d'aisance avec l'outil
+
+ - Suivre les retours clients pour identifier les problèmes récurrents et contribuer à l'amélioration continue du support
+
+ - Collaborer de manière transverse avec les équipes Produit, Ingénierie et Customer Success pour résoudre les cas complexes et assurer le suivi des retours clients
+
+ - Te tenir informé(e) des nouvelles fonctionnalités et mises à jour produit pour accompagner au mieux les clients
+
+Ton profil
+
+ - Français natif + anglais courant, écrit et parlé
+
+ - Parler une autre langue est un plus, l'espagnol en particulier
+
+ - Au moins un an d'expérience en support ou service client (chat, téléphone ou email)
+
+ - Une forte orientation client, et une communication qui s'adapte facilement à chaque profil et à chaque situation
+
+ - Un vrai sens de la résolution de problèmes : structuré(e), créatif(ve) quand il le faut, et capable de garder ton calme sous pression
+
+ - Empathique et attentif(ve), avec une réelle capacité d'écoute qui va au-delà de la simple réponse
+
+ - Organisé(e) et proactif(ve), capable de suivre plusieurs dossiers à la fois sans perdre en qualité
+
+ - Autonome, tout en sachant collaborer efficacement avec différentes équipes
+
+ - Prêt(e) à t'installer à Barcelone pour rejoindre notre équipe sur place
+
+Ce que nous offrons
+
+ - Un package de relocation pour faciliter ton déménagement à Barcelone 
+
+ - Un salaire attractif, complété par des primes liées à ta performance
+
+ - Une participation au capital de l'entreprise, acquise progressivement, avec une part croissante au fil du temps
+
+ - Mutuelle santé privée
+
+ - Des avantages flexibles pour économiser sur les repas, la garde d'enfants, les transports ou encore la formation, grâce à une rémunération sur-mesure
+
+ - La possibilité de débloquer ton salaire à tout moment, sans attendre la fin du mois
+
+ - Un livre de ton choix offert, et l'accès à une bibliothèque partagée avec toute l'équipe
+
+ - Une équipe internationale de plus de 35 nationalités, dans nos bureaux de Barcelone, l'une des capitales tech d'Europe"
+europe_onsite_other,Barcelona,sdr_bdr,,Amenitiz, Business Development Representative - Catalan & Spanish  Market,Barcelona,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/9e78a749-f3e7-41e4-bca5-50dfe3b9cb36,ashby,2026-12-15,"Com a Business Development Representative a Amenitiz, seràs responsable de tot el cicle de vendes - des del primer contacte fins a la signatura del contracte. Aquest no és un rol de ""concertar reunions"". Prospectaràs, faràs demos, gestionaràs objeccions i tancaràs acords, portant el teu pipeline i la teva contribució als ingressos de principi a fi.
+
+Els nostres clients són hotelers independents d'arreu d'Europa: establiments familiars, hotels boutique i petites cadenes que la tecnologia pensada per a grans cadenes no acaba de cobrir. Amb més de 15.000 clients i una valoració de satisfacció de 4,8/5, el producte té una validació de mercat sòlida. Vendràs una solució que suposa una diferència mesurable - i seràs responsable de tot el procés per fer-ho possible.
+
+La teva missió
+
+ - Prospecció i generació de pipeline: Contacta amb clients potencials per trucada, correu electrònic i xat. Manté un nivell d'activitat alt i construeix un pipeline consistent des de zero. Ets propietari/a de tot el teu funnel.
+
+ - Descobriment i qualificació: Entén la situació actual de cada prospecte, els seus reptes i necessitats operatives. Identifica ràpidament l'ajust (fit), prioritza les oportunitats i posiciona Amenitiz de manera rellevant per a cada negoci.
+
+ - Demos de producte: Fes demostracions estructurades i personalitzades que connectin les funcionalitats del producte amb problemes reals del negoci. Facilita la decisió al client.
+
+ - Gestió d'objeccions i tancament: Navega dubtes, comparatives amb la competència i objeccions de timing amb confiança. Crea urgència quan estigui justificada. Tanca l'acord.
+
+ - Gestió del pipeline: Mantén HubSpot precís i actualitzat. Fes previsions fiables i assegura't que cap seguiment es quedi pendent.
+
+ - Col·laboració: Treballa amb el lideratge de Vendes i els companys/es per afinar contínuament el teu enfocament. Comparteix feedback del mercat, patrons d'objeccions i insights competitius per ajudar l'equip a millorar.
+
+Sobre tu
+
+ - Entre 2 i 4 anys d'experiència en vendes B2B de cicle complet - prospecció, demo i tancament
+
+ - Parlant nadiu d'espanyol amb un bon nivell d'anglès (escrit i parlat)
+
+ - Còmode/a treballant en un entorn dinàmic i orientat a resultats
+
+ - Assumeixes plena propietat del teu pipeline i resultats, no només de les mètriques d'activitat
+
+ - Enfocament estructurat en la gestió del pipeline - fas previsions precises i fas seguiment de manera consistent
+
+ - Resilient i constant en un entorn d'alt volum i orientat a objectius
+
+ - Es valora molt l'experiència en SaaS o tecnologia B2B
+
+ - Es valora coneixement de HubSpot o eines de CRM similars
+
+Què oferim
+
+ - Salari competitiu + comissió sense límit basada en el rendiment
+
+ - Stock options amb un calendari de vesting progressiu
+
+ - Assegurança mèdica completa
+
+ - Accés al salari a demanda - sense necessitat d'esperar a final de mes
+
+ - Un pla de carrera estructurat amb criteris definits a cada nivell
+
+ - Beneficis flexibles - descomptes en menjar, transport, formació i més
+
+ - Qualsevol llibre, comprat per a tu, més accés a una biblioteca compartida de l'equip
+
+ - Un equip internacional amb més de 35 nacionalitats, ubicat en un dels principals hubs tecnològics d'Europa
+
+#LI-LD1"
+europe_onsite_other,Barcelona,sdr_bdr,,Amenitiz,Business Development Representative - Mercado español,Barcelona,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/093d315b-9864-4060-b8b2-4ed0c62207ec,ashby,2026-12-15,"Como Business Development Representative en Amenitiz, gestionarás el ciclo de venta completo, desde el primer contacto hasta la firma del contrato. Aquí no te limitarás a agendar reuniones: prospectarás, harás demos, resolverás objeciones y cerrarás acuerdos, siendo responsable de tu pipeline y de tu contribución a los ingresos de principio a fin.
+
+Nuestros clientes son hoteleros independientes de toda Europa: alojamientos familiares, hoteles boutique y pequeñas cadenas a los que la tecnología pensada para las grandes cadenas no da respuesta. Con más de 15.000 clientes y una valoración de 4,8/5, el producto cuenta con una sólida validación en el mercado. Venderás una solución que marca una diferencia real y medible, y estarás al frente de todo el proceso para que tus clientes lo consigan.
+
+Tu misión
+
+ - Prospección y generación de pipeline: contactarás con clientes potenciales por teléfono, email y chat. Mantendrás un alto nivel de actividad y construirás un pipeline sólido desde cero. Tu embudo es tuyo de principio a fin.
+
+ - Discovery y cualificación: entenderás la situación actual de cada prospecto, sus retos y sus necesidades operativas. Identificarás rápidamente el encaje, priorizarás oportunidades y posicionarás Amenitiz de forma relevante para cada negocio.
+
+ - Demos de producto: realizarás demostraciones estructuradas y personalizadas que conecten las funcionalidades del producto con problemas reales de negocio. Harás que la decisión sea fácil y viable para el cliente.
+
+ - Gestión de objeciones y cierre: gestionarás dudas, comparaciones con la competencia y objeciones de timing con seguridad. Crearás urgencia cuando esté justificada. Y cerrarás el acuerdo.
+
+ - Gestión del pipeline: mantendrás HubSpot preciso y actualizado. Harás previsiones fiables y te asegurarás de que ningún seguimiento se quede sin hacer.
+
+ - Colaboración: trabajarás con el equipo de dirección de Ventas y con tus compañeros para mejorar continuamente vuestro enfoque. Compartirás feedback del mercado, patrones de objeciones e información sobre la competencia para ayudar al equipo a crecer.
+
+Sobre ti
+
+ - Tienes entre 2 y 4 años de experiencia en ventas B2B de ciclo completo: prospección, demo y cierre.
+
+ - Tu lengua materna es el español y tienes un buen nivel de inglés (escrito y hablado).
+
+ - Te sientes cómodo/a en un entorno dinámico y orientado a resultados.
+
+ - Asumes la plena responsabilidad de tu pipeline y de tus resultados, no solo de tus métricas de actividad.
+
+ - Gestionas tu pipeline de forma estructurada: haces previsiones precisas y haces seguimiento con constancia.
+
+ - Eres resiliente y constante en un entorno de alto volumen y orientado a objetivos.
+
+ - Se valorará muy positivamente la experiencia en SaaS o tecnología B2B.
+
+ - Conocer HubSpot u otro CRM similar es un plus.
+
+Lo que te ofrecemos
+
+ - Salario competitivo + comisiones sin límite según tu rendimiento
+
+ - Stock options con un calendario de vesting progresivo
+
+ - Seguro médico completo
+
+ - 25 días de vacaciones desde el primer día, que pasan a 28 después del primer año y a 30 después de dos años
+
+ - 10 € al día para comer a través de nuestra cantina virtual, Kombo, cada día que trabajes desde la oficina
+
+ - Acceso a tu salario bajo demanda, sin tener que esperar a final de mes
+
+ - Un plan de carrera estructurado con criterios definidos en cada nivel
+
+ - Retribución flexible: ahorra en comida, guardería, transporte y formación con opciones de retribución a tu medida
+
+ - El libro que quieras, comprado para ti, además de acceso a una biblioteca compartida del equipo
+
+ - Un equipo internacional de más de 35 nacionalidades en uno de los principales hubs tecnológicos de Europa"
+europe_onsite_other,Munich,founders_associate,,Clera,"Founder Associate, Operations",Munich,On-site,Not remote,On-site role,OnSite,€55K – €75K,https://jobs.ashbyhq.com/Clera/b9df46c1-24c9-4b75-923c-0c9fb600da23,ashby,2026-12-19,"ABOUT THE ROLE
+
+Join an early-stage B2B fashion marketplace in a hands-on operations role, working directly with the Managing Director. You will help build foundational processes and take on cross-functional work that supports the company's growth.
+
+
+WHAT YOU'LL DO
+
+ - Support the Managing Director with core business operations and strategic initiatives.
+
+ - Build and scale operational processes as the business grows.
+
+ - Lead cross-functional projects across logistics, marketplace operations, and buyer and seller workflows.
+
+ - Identify and resolve operational bottlenecks to support growth.
+
+ - Contribute to day-to-day work across finance, compliance, and vendor management.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Under two years of full-time work experience.
+
+ - Zero-to-one experience as an intern or employee at a funded early-stage startup.
+
+ - A degree from a highly regarded university.
+
+ - A resourceful, hands-on approach and comfort working in an ambiguous, fast-moving environment.
+
+ - Strong work ethic and ability to execute with limited resources.
+
+
+COMPENSATION & BENEFITS
+
+Base salary of €55,000 to €75,000 annually, plus equity.
+
+
+LOCATION
+
+On-site in Munich, Germany. Relocation support is available."
+europe_onsite_other,Barcelona,sdr_bdr,,Hudl,Sales Development Representative,"Barcelona, Spain | Spain - Barcelona Office",Unclear,Unclear,Workplace type not stated,,,https://job-boards.greenhouse.io/hudl/jobs/8467381,greenhouse,2026-12-10,"At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and our employees feel it—their votes helped us become one of the Top 100 Inspiring Workplaces .
+
+We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That’s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more.
+
+Ready to join us?
+
+ Your Role 
+
+ Your Role We are looking for a Sales Development Representative to join our team selling to the elite market. You’ll focus on inbound sales development and outbound prospecting of new customers. Moreover, you will generate, qualify, and filter new leads, converting them into opportunities and driving the full sales cycle - including negotiating and closing business to achieve your New ARR targets. 
+
+ In this role, you’ll: 
+
+- Be a partner . Together with Sales Development Representatives, you’ll build a territory success plan that identifies expansion opportunities. You’ll find the best way to reach prospects to generate additional revenue. 
+
+- Build a strong pipeline. By prospecting inbound and outbound leads, qualifying and converting them into opportunities sales, you’ll help drive revenue growth for the company
+
+- Manage our systems . You’ll maintain an accurate Salesforce pipeline by properly moving opportunities across stages and evaluating deals for the appropriate value.
+
+- Work toward goals . You’ll aim to achieve set monthly, quarterly and yearly targets by running demos and calls to understand client needs, and identifying opportunities for upselling additional services.
+
+ This role requires at least three days per week in the office, so we're currently considering candidates who live within a commuting distance of our office in Barcelona.
+
+ Must-Haves 
+
+- Excellent communicator. You’re able to get your message across through verbal and written communication, and you have great presentation skills.
+
+- Proactive . You’re always on top of reaching out to clients, and you love going the extra mile to help a customer.
+
+- Experienced. You’ve spent a couple of years in sales and are ready to identify new business opportunities.
+
+- Empathetic. You can step into the customer’s world, understanding their problems to provide better solutions.
+
+- Organized. You have workflows and processes that help prioritize what’s most important.
+
+- A team player. You improve every team you’re on with your collaborative nature.
+
+ Nice-to-Haves 
+
+- Sports technology savvy . If you already understand our products and are able to effectively communicate their value to clients, that’s a plus. 
+
+- Growth mindset. You’re not willing to settle for where you’re at.
+
+- Salesforce experience. You have worked with a CRM like Salesforce, and have a disciplined approach to approaching and engaging partners.
+
+ Our Role 
+
+- Champion work-life harmony . We’ll give you the flexibility you need in your work life (e.g., flexible vacation time above any required statutory leave, company-wide holidays and timeout (meeting-free) days, remote work options and more) so you can enjoy your personal life too.
+
+- Guarantee autonomy . We have an open, honest culture and we trust our people from day one. Your team will support you, but you’ll own your work and have the agency to try new ideas.
+
+- Encourage career growth. We’re lifelong learners who encourage professional development. We’ll give you tons of resources and opportunities to keep growing.
+
+- Provide an environment to help you succeed . We've invested in our offices, designing incredible spaces with our employees in mind. But whether you’re at the office or working remotely, we’ll provide you the tech you need to do your best work.
+
+- Support your wellbeing. Depending on location, we offer medical and retirement benefits for employees—but no matter where you’re located, we have resources like our Employee Assistance Program and employee resource groups to support your mental health.
+
+ Compensation
+ The base salary range and on-target earnings (OTE) for this role are displayed below. Typically, the total compensation will fall within the middle of the OTE band. 
+
+ Our compensation decisions are based on an individual's experience, skills and education in line with our internal pay equity practices.
+
+ Final compensation will depend on your performance against quotas outlined in your Individual Sales Plan (ISP) upon hire.
+
+ Base Salary Range
+ €18.000 — €20.000 EUR 
+
+ On-Target Earnings
+ €26.000 — €30.000 EUR 
+
+ Privacy Policy 
+
+ Hudl Applicant and Candidate Privacy Policy"
+german_or_dach,You will build pipeline across the DACH region through outbound prospecting and event engagement.,sdr_bdr,,Clera,"Sales Development Representative (SDR), SEO Tools",Munich,On-site,Not remote,On-site role,OnSite,€55K – €80K,https://jobs.ashbyhq.com/Clera/a4709094-8b83-4157-8996-ca9e8568a7c7,ashby,2026-12-19,"ABOUT THE ROLE
+
+Join the sales team at an early-stage AI-powered content software company, engaging marketing, SEO, and content leaders at mid-market and enterprise organizations. You will build pipeline across the DACH region through outbound prospecting and event engagement.
+
+
+WHAT YOU'LL DO
+
+ - Make daily cold calls to marketing, SEO, and content decision-makers to start conversations and qualify interest.
+
+ - Build and maintain lead lists using AI-assisted research, enrichment, and personalization tools.
+
+ - Run and optimize outbound campaigns across phone, LinkedIn, and email.
+
+ - Attend industry events and trade shows in the DACH region, engage attendees, and book follow-up meetings.
+
+ - Qualify inbound and outbound leads, schedule demos for the sales team, and maintain accurate CRM records.
+
+ - Share structured feedback on objections, competitor activity, and customer needs with the wider team.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - One to two years of experience in sales development, business development, or a similar prospecting or customer success role.
+
+ - Fluency in German and English, with experience booking appointments through cold calling.
+
+ - Hands-on experience with multichannel outreach by phone, LinkedIn, and email.
+
+ - Proficiency with AI-assisted prospecting tools such as Clay, Apollo, and ChatGPT.
+
+ - Experience selling SEO tools or working with SEO teams, and familiarity with buyer personas and topics such as AI Overviews and traffic loss.
+
+ - Experience participating in trade shows or industry events, and willingness to travel within the DACH region.
+
+
+COMPENSATION & BENEFITS
+
+Base salary: €55,000 to €80,000 annually. Visa sponsorship policy was not provided.
+
+
+LOCATION
+
+On-site in Munich, Bavaria, Germany."
+other_language_required,Native Portuguese,sdr_bdr,,Amenitiz,SMB Business Development Representative - Portuguese Market (Full cycle),Lisbon,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/0b0d43d9-e087-468f-a300-a2cf3d9968b6,ashby,2026-10-29,"As a Business Development Representative at Amenitiz, you will own the full sales cycle - from the first outreach to a signed contract. This is not a meeting-booking role. You will prospect, run demos, handle objections and close deals, managing your pipeline and revenue contribution end-to-end.
+
+Our customers are independent hoteliers across Europe: family-run properties, boutique hotels and small chains underserved by technology built for large chains. With over 15,000 customers and a 4.8/5 satisfaction rating, the product has strong market validation. You will be selling a solution that makes a measurable difference - and you will own the entire process of getting them there.
+
+Your mission
+
+ - Prospecting & pipeline generation: Reach out to potential customers through calls, emails and chat. Maintain high activity levels and build a consistent pipeline from scratch. You own your full funnel.
+
+ - Discovery & qualification: Understand each prospect's current setup, their challenges and operational needs. Identify fit quickly, prioritise opportunities and position Amenitiz in a way that is relevant to each business.
+
+ - Product demos: Run structured, tailored demonstrations that connect product features to real business problems. Make the decision easy and viable for the client.
+
+ - Objection handling & closing: Navigate doubts, competitive comparisons and timing objections with confidence. Create urgency where it is earned. Close the deal.
+
+ - Pipeline management: Keep HubSpot accurate and up to date. Forecast reliably and ensure no follow-up slips through.
+
+ - Collaboration: Work with Sales leadership and peers to continuously sharpen your approach. Share market feedback, objection patterns and competitive insights to help the team improve.
+
+About you
+
+ - 2-4 years of experience in full cycle B2B sales - prospecting, demo and closing
+
+ - Native Portuguese speaker with a strong level of English (written and spoken)
+
+ - Comfortable working in a fast-paced, results-driven environment
+
+ - You take full ownership of your pipeline and results, not just activity metrics
+
+ - Structured approach to pipeline management - you forecast accurately and follow up consistently
+
+ - Resilient and consistent in a high-volume, target-driven environment
+
+ - Experience in SaaS or B2B technology is highly valued
+
+ - Familiarity with HubSpot or similar CRM tools is a plus
+
+What we offer
+
+ - 25-30K base salary + uncapped commission based on performance
+
+ - Stock options with a progressive vesting schedule
+
+ - A structured career path with defined criteria at every level
+
+ - Any book, purchased for you, plus access to a shared team library
+
+ - An international team of 35+ nationalities based in one of Europe's leading tech hubs
+   
+   
+
+ "
+other_language_required,Native French,support,,Amenitiz,Customer Care Specialist - French Market ,Barcelona,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/f35177a9-9305-4eea-8a79-e7fa2764cc92,ashby,2026-11-09,"About the role
+
+As a Customer Care Specialist for the French Market at Amenitiz, you are the primary point of contact for our customers - independent hoteliers and property owners who rely on our platform to run their business day to day. Your role is to resolve issues efficiently, build product confidence, and ensure that every customer interaction leaves them better equipped to get value from Amenitiz.
+
+This is a role for someone who combines genuine customer empathy with structured problem-solving. You are not just answering tickets - you are helping hoteliers become self-sufficient on a product that directly improves how they operate.
+
+Your missions
+
+ - Deliver high-quality support across chat, phone, and email, ensuring customers receive timely and effective assistance
+
+ - Guide customers through the platform, building their product knowledge and reducing dependency on reactive support
+
+ - Diagnose and resolve technical issues with a structured, efficient approach - escalating to Product and Engineering where needed
+
+ - Build strong relationships with customers that contribute to satisfaction, loyalty, and long-term retention
+
+ - Listen actively and adapt your communication style to each customer's profile and level of technical familiarity
+
+ - Monitor customer feedback to identify recurring issues and surface opportunities to improve support processes
+
+ - Collaborate cross-functionally with Product, Engineering, and Customer Success to resolve complex cases and close the feedback loop
+
+ - Stay current on new features and product updates to ensure customers always receive accurate, relevant guidance
+
+About you
+
+ - Native French speaker with strong written and verbal English
+
+ - Fluent in Spanish is a strong plus
+
+ - Minimum one year of experience in a customer-facing role - chat, phone, or email support
+
+ - Strong customer orientation with the ability to tailor communication to different profiles and situations
+
+ - A natural problem-solver: structured in your approach, creative when needed, and calm under pressure
+
+ - Empathetic and attentive - you listen to understand, not just to respond
+
+ - Organised and proactive, with the ability to manage multiple open cases without losing quality or follow-through
+
+ - Comfortable working autonomously while collaborating effectively across teams
+
+Our offer
+
+ - Competitive salary with performance-based incentives
+
+ - Stock options with a progressive vesting schedule
+
+ - Comprehensive health insurance
+
+ - 25 days of holidays from day one, rising to 28 after your first year and 30 after two years
+
+ - €10 a day for lunch through our virtual canteen, Kombo, every day you work from the office
+
+ - Flexible benefits - save on meals, childcare, transportation, and training with our tailored remuneration options
+
+ - On-demand salary access - no need to wait until the end of the month
+
+ - Any book, purchased for you, plus access to a shared team library
+
+ - An international team of 35+ nationalities based in one of Europe's leading tech hubs
+
+#LI-LD1"
+other_language_required,Native Italian,support,,Amenitiz,Customer Onboarding Specialist - Italian and Spanish Market,Barcelona,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/f9705f39-65b4-474c-96bf-4dcadbcc174a,ashby,2026-11-30,"About the role
+
+As a Customer Onboarding Specialist at Amenitiz, you are one of the first people a new customer works with after signing. Your role is to guide independent hoteliers and property owners through the platform, ensure they launch with confidence, and set them up to get real value from day one.
+
+This is a hands-on, customer-facing role with direct and visible impact on product adoption and customer satisfaction. You will work closely with your Team Lead and teammates, following clear processes while developing your expertise in SaaS and customer experience.
+
+Your mission
+
+ - Guide new customers through the onboarding process, ensuring a smooth and confident launch on the Amenitiz platform
+
+ - Train hoteliers in a practical and engaging way, helping them become autonomous and self-sufficient users
+
+ - Build strong relationships with your assigned customers and contribute directly to their satisfaction and retention
+
+ - Serve as a reliable point of contact during onboarding - understanding customer needs and helping them find the right solutions
+
+ - Collaborate closely with your Team Lead and teammates to deliver a consistent, high-quality onboarding experience
+
+ - Share customer feedback and observations with the team to continuously improve how we onboard new clients
+
+About you
+
+ - Native Italian speaker and fluent in Spanish with strong written and verbal English.
+
+ - 1+ years of experience in a customer-facing role; travel tech background is a strong plus
+
+ - You explain complex topics clearly and adapt your communication style to different customers and contexts
+
+ - Curious, proactive, and comfortable asking for feedback and support
+
+ - Organised and reliable, with a genuine interest in growing your skills in a team environment
+
+ - Proficient in Excel; familiarity with tools such as Stripe, Notion, Intercom, or Zendesk is a plus
+
+Our offer
+
+ - Competitive salary with performance-based incentives
+
+ - Stock options with a progressive vesting schedule
+
+ - Comprehensive health insurance
+
+ - Flexible benefits - save on meals, childcare, transportation, and training with our tailored remuneration options
+
+ - On-demand salary access - no need to wait until the end of the month
+
+ - Any book, purchased for you, plus access to a shared team library
+
+ - An international team of 35+ nationalities based in one of Europe's leading tech hubs"
+other_language_required,Native Italian,support,,Amenitiz, Customer Care Specialist - Italian Market,Barcelona,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/5670da94-4790-43e1-bc59-b1427a685e25,ashby,2026-11-27,"About the role
+
+As a Customer Care Specialist for the Italian market at Amenitiz, you are the primary point of contact for our customers - independent hoteliers and property owners who rely on our platform to run their business day to day. Your role is to resolve issues efficiently, build product confidence, and ensure that every customer interaction leaves them better equipped to get value from Amenitiz.
+
+This is a role for someone who combines genuine customer empathy with structured problem-solving. You are not just answering tickets - you are helping hoteliers become self-sufficient on a product that directly improves how they operate.
+
+
+
+Your mission
+
+ - Deliver high-quality support across chat, phone, and email, ensuring customers receive timely and effective assistance
+
+ - Guide customers through the platform, building their product knowledge and reducing dependency on reactive support
+
+ - Diagnose and resolve technical issues with a structured, efficient approach - escalating to Product and Engineering where needed
+
+ - Build strong relationships with customers that contribute to satisfaction, loyalty, and long-term retention
+
+ - Listen actively and adapt your communication style to each customer's profile and level of technical familiarity
+
+ - Monitor customer feedback to identify recurring issues and surface opportunities to improve support processes
+
+ - Collaborate cross-functionally with Product, Engineering, and Customer Success to resolve complex cases and close the feedback loop
+
+ - Stay current on new features and product updates to ensure customers always receive accurate, relevant guidance
+
+
+
+About you
+
+ - Native Italian speaker + fluent in Spanish with strong written and verbal English
+
+ - Minimum one year of experience in a customer-facing role - chat, phone, or email support
+
+ - Strong customer orientation with the ability to tailor communication to different profiles and situations
+
+ - A natural problem-solver: structured in your approach, creative when needed, and calm under pressure
+
+ - Empathetic and attentive - you listen to understand, not just to respond
+
+ - Organised and proactive, with the ability to manage multiple open cases without losing quality or follow-through
+
+ - Comfortable working autonomously while collaborating effectively across teams
+
+
+
+Our offer
+
+ - Competitive salary with performance-based incentives
+
+ - Stock options with a progressive vesting schedule
+
+ - Comprehensive health insurance
+
+ - 25 days of holidays from day one, rising to 28 after your first year and 30 after two years
+
+ - €10 a day for lunch through our virtual canteen, Kombo, every day you work from the office
+
+ - Flexible benefits - save on meals, childcare, transportation, and training with our tailored remuneration options
+
+ - On-demand salary access - no need to wait until the end of the month
+
+ - Any book, purchased for you, plus access to a shared team library
+
+ - An international team of 35+ nationalities based in one of Europe's leading tech hubs
+   
+   
+
+#LI-LD1"
+other_language_required,Native Spanish,sdr_bdr,,Amenitiz, Business Development Representative - Spanish Market,Barcelona,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/amenitiz/a456fbab-e4a2-4da7-9553-3371fc5e6738,ashby,2026-12-15,"As a Business Development Representative at Amenitiz, you will own the full sales cycle - from the first outreach to a signed contract. This is not a meeting-booking role. You will prospect, run demos, handle objections and close deals, managing your pipeline and revenue contribution end-to-end. Our customers are independent hoteliers across Europe: family-run properties, boutique hotels and small chains underserved by technology built for large chains. With over 15,000 customers and a 4.8/5 satisfaction rating, the product has strong market validation. You will be selling a solution that makes a measurable difference - and you will own the entire process of getting them there. 
+
+
+
+Your mission
+
+ - Prospecting & pipeline generation: Reach out to potential customers through calls, emails and chat. Maintain high activity levels and build a consistent pipeline from scratch. You own your full funnel.
+
+ - Discovery & qualification: Understand each prospect's current setup, their challenges and operational needs. Identify fit quickly, prioritise opportunities and position Amenitiz in a way that is relevant to each business.
+
+ - Product demos: Run structured, tailored demonstrations that connect product features to real business problems. Make the decision easy and viable for the client.
+
+ - Objection handling & closing: Navigate doubts, competitive comparisons and timing objections with confidence. Create urgency where it is earned. Close the deal.
+
+ - Pipeline management: Keep HubSpot accurate and up to date. Forecast reliably and ensure no follow-up slips through.
+
+ - Collaboration: Work with Sales leadership and peers to continuously sharpen your approach. Share market feedback, objection patterns and competitive insights to help the team improve.
+
+
+
+About you
+
+ - 2 to 4 years of experience in full cycle B2B sales - prospecting, demo and closing
+
+ - Native Spanish speaker with a strong level of English (written and spoken)
+
+ - Comfortable working in a fast-paced, results-driven environment
+
+ - You take full ownership of your pipeline and results, not just activity metrics
+
+ - Structured approach to pipeline management - you forecast accurately and follow up consistently
+
+ - Resilient and consistent in a high-volume, target-driven environment
+
+ - Experience in SaaS or B2B technology is highly valued
+
+ - Familiarity with HubSpot or similar CRM tools is a plus
+
+
+
+Our offer
+
+ - Competitive salary + uncapped commission based on performance
+
+ - Stock options with a progressive vesting schedule
+
+ - Comprehensive health insurance
+
+ - 25 days of holidays from day one, rising to 28 after your first year and 30 after two years
+
+ - €10 a day for lunch through our virtual canteen, Kombo, every day you work from the office
+
+ - On-demand salary access - no need to wait until the end of the month
+
+ - A structured career path with defined criteria at every level
+
+ - Flexible benefits - save on meals, childcare, transportation, and training with our tailored remuneration options
+
+ - Any book, purchased for you, plus access to a shared team library
+
+ - An international team of 35+ nationalities based in one of Europe's leading tech hubs
+
+#LI-LD1"
+required_tech_skills,"- Working SQL proficiency and experience with a BI tool (Mode, Omni, or similar) for pulling and checking data",bizops,,Quo,Revenue Operations Analyst,Remote - United States & Canada,Remote,Needs check,"Remote, but location limited to Remote - United States & Canada; text does not say Europe-wide",Remote,,https://jobs.ashbyhq.com/quo/9e974f5d-2389-4a97-94cc-b4f13565a801,ashby,2026-11-24,"Small businesses represent 99.9% of all companies, yet they're still forced to choose between clunky, outdated enterprise phone systems or their personal phones. This multi-billion dollar market has been overlooked for decades, left to cobble together solutions that slow them down instead of helping them grow.
+
+ 
+
+Quo is changing that. We bring calls, texts, and customer information together into one easy-to-use, AI-powered platform. We're not just building a phone system. We're setting a new standard for how businesses connect with their customers.
+
+ 
+
+Driven by our values, we move fast, build with determination, and obsess over delivering value to the businesses that have been underserved for far too long.
+
+ 
+
+Today, Quo is trusted by more than 120,000 companies and rated #1 in customer satisfaction on G2. We're backed by Y Combinator, Tiger Global, Craft Ventures, Slow Ventures, and other top-tier investors. It's safe to say we're onto something big.
+
+
+ABOUT THE ROLE
+
+We're looking for a Revenue Operations Analyst to be the operational backbone of our revenue org: the person who keeps our revenue systems and data trustworthy, so our New Business, Franchise, Customer Success, and Partnerships teams can run on numbers they believe.
+
+You’ll work directly with leaders across every revenue function, learn the full stack from Salesforce to our AI-powered workflows, and join a small team where your work is visible. You’ll start close to the day-to-day requests, because that’s the fastest way to learn our systems and our teams. Over your first few months, you’ll move from handling requests to fixing what causes them, with about a third of your time going to improvement projects once you’re ramped.
+
+This is a hands-on IC role reporting to the Director of Revenue Operations and working closely with the Sr. Revenue Operations Manager.
+
+
+
+
+SOME OF THE THINGS YOU’LL DO: 
+
+ - Keep dashboards and Salesforce reports accurate as the revenue teams’ needs evolve, partnering with our Data team, and support ad hoc analysis for revenue leadership
+
+ - Monitor data quality (completeness, duplicates, stale records), fix issues at the source, and own specific targets such as account matching and activity tracking
+
+ - Validate key metrics before they reach dashboards or alerts. As we add more automated signals for our revenue teams, track whether they lead to action and work with the team to refine them
+
+ - Monitor our automated and AI-powered workflows, diagnose failures, and handle light maintenance
+
+ - Be the go-to partner for our revenue teams on Salesforce, dashboards, and other revenue tools
+
+ - Diagnose and fix broken syncs, report errors, and data discrepancies, tracing them to the root cause so they don’t repeat
+
+ - Manage intake for revenue team requests: prioritize, resolve routine asks end to end, escalate urgent or complex ones, and close the loop
+
+ - Manage our operating knowledge base: keep the data dictionary, runbooks, and FAQs accurate as systems change, and use request trends to cut repeat questions
+
+ - Handle day-to-day administration of the revenue tech stack, and test Salesforce changes after they ship
+
+ - Support routing, onboarding handoff, and renewal processes, and flag breakdowns so they get fixed at the source
+
+ - Support quota, territory, and forecasting cycles with data pulls and reconciliation
+   
+   
+
+
+ABOUT YOU 
+
+ - 1-3 years in Revenue Operations, Sales Operations, or a related role, ideally at a SaaS or high-growth tech company
+
+ - Comfortable working in Salesforce day to day: reports, dashboards, and basic flow and automation troubleshooting
+
+ - Working SQL proficiency and experience with a BI tool (Mode, Omni, or similar) for pulling and checking data
+
+ - Detail-oriented: you catch a broken sync or a duplicate record before it becomes a bad decision
+
+ - Strong communicator: you can explain a data issue to a rep or an exec without jargon
+
+ - Comfortable being a go-to partner for the revenue team: prioritizing competing asks and following through until they’re resolved
+
+ - Comfortable using AI tools (Claude, Gumloop, or similar) to automate your own repetitive work
+   
+   
+
+
+NICE TO HAVE
+
+ - Experience at a PLG or product-led company
+
+ - Experience in a customer-facing or quota-bearing role (BDR, SDR, CSM, etc.)
+
+ - Salesforce Administrator certification or hands-on admin experience
+
+ - Familiarity with tools in our stack: Gong, Outreach, Default, Unify, PartnerStack, SmartLead, Snowflake, or Fivetran
+   
+   
+
+
+COMPENSATION
+
+The annual base salary range for this position is as follow, plus equity and benefits:
+
+ - SF Bay Area, Los Angeles, Seattle, Portland, Boston, New York, and Washington, DC Metro: $108,000 - $127,000 USD
+
+ - All other US Locations: $97,000 - $114,000 USD
+
+ - Canada: $99,000 - $115,000 CAD
+
+The ranges displayed reflect the target for new hire salaries, and within each range, individual pay is determined by your skills and experience, as well as relevant education. Your recruiter can share more and answer questions about the specific salary range during the hiring process.
+
+Salary is just one component of Quo’s total compensation package. Your total rewards package will include equity, extensive medical coverage, a monthly lifestyle stipend, and a flexible PTO policy.
+
+
+WHO WE ARE
+
+ 
+
+We're a remote-first company with a culture of trust, autonomy, and action. As we rapidly grow, we're intentionally building communities in a handful of hub cities while continuing to hire great talent wherever they happen to live. If you're looking for a place to do your best work, we'd love to hear from you.
+
+ 
+
+And remember, there's no such thing as a 'perfect' candidate. We're looking for optimists with grit and determination, who are excited to face the challenges of a growing startup. Quo is the type of company where you can grow, and we encourage you to apply for this role even if you don't think you meet all the requirements.
+
+ 
+
+We are committed to creating an inclusive and diverse work environment. It is important that you are able to bring your authentic self to work every day. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. #LI-Remote #PostLI"
+required_tech_skills,- SQL experience.,bizops,,Sierra,Revenue Operations,Singapore,On-site,Not remote,On-site role,OnSite,,https://jobs.ashbyhq.com/Sierra/f93532f0-c9aa-4fa2-9f3e-63a66eca8cd7,ashby,2026-11-23,"ABOUT US
+
+Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia.
+
+We are guided by a set of values that are at the core of our actions and define our culture: Trust, Customer Obsession, Craftsmanship, Intensity, and a commitment to balancing Family along the way. These values are the foundation of our work, and we are committed to upholding them in everything we do.
+
+Sierra was co-founded by Bret Taylor https://www.linkedin.com/in/brettaylor/ and Clay Bavor https://www.linkedin.com/in/claybavor/ who first met while working together at Google over 20 years ago. Bret currently serves as Chairman of the Board of Open AI. Previously, he was co-CEO of Salesforce and CTO of Facebook. Clay spent 18 years at Google, where he most recently led Google Labs.
+
+
+WHAT YOU’LL DO
+
+ - Support our Sales, Marketing, and customer-facing teams, which might include:
+   
+   - Driving end-to-end GTM processes, including developing customer presentations, and delivering financial analyses to enable team success.
+   
+   - Analyzing, optimizing, and implementing sales territories and processes for a fast-growing sales team.
+   
+   - Building out prospecting programs and marketing campaigns, helping the sales team to drive net new demand
+   
+   - Help define and scale the playbook for how Sierra builds, evaluates, launches, and expands AI agents at large enterprises.
+   
+   - Work closely with account teams to identify whitespace, prioritize expansion opportunities, and build repeatable motions that convert post-sale momentum into durable revenue growth.
+
+ - Work with Pricing, Legal, Operations, Sales, Agent Development & Finance teams to identify inefficiencies in current GTM operations and design scalable solutions to help Sierra scale.
+
+ - Turn insight into action: Analyze complex datasets and translate findings into clear, executive-ready recommendations that drive high-leverage decisions.
+
+ - Take on special projects and initiatives related to international expansion, pricing, marketing, legal, deal strategy
+
+ - Serve as a versatile, proactive team player, taking on both foundational tasks and high-impact strategic initiatives that drive the GTM team’s success.
+
+ - Leverage AI-native tools such as Claude Code, Cursor, and Codex to build lightweight internal systems, automate workflows, and create operational leverage.
+
+
+WHAT YOU’LL BRING
+
+ - 4+ years of experience in revenue operations, sales operations, management consulting, corporate strategy, or business operations.
+
+ - Proficiency in financial modeling and data analysis (e.g., Excel, Google Sheets); experience with data visualization tools (e.g., Tableau, Looker, or Power BI).
+
+ - A detail-oriented, methodical, and process-driven mentality that is focused on both accuracy and efficiency.
+
+ - Demonstrated ability to manage multiple projects, prioritize effectively, and meet deadlines.
+
+ - A proactive mindset with the ability to navigate ambiguity, drive and execute initiatives, and deliver results in a fast-paced, dynamic environment.
+
+ - Strong written and verbal communication skills, with the ability to distill complex ideas and problems into straightforward, actionable recommendations, especially to executives.
+
+
+EVEN BETTER…
+
+ - SQL experience.
+
+ - Familiarity with CRM platforms (e.g., Salesforce, HubSpot) and marketing automation tools.
+
+ - Previous 0-1 startup or operational experience.
+
+
+OUR VALUES
+
+ - Trust: We do the right thing, even when no one is looking, and even when it’s hard. When we screw up, we take accountability, fully and completely. We act in such a way that if all of our actions were completely visible to our customers, we would be proud.
+
+ - Customer Obsession: Our entire business is designed to ensure every agent built on Sierra succeeds, and that we are accountable to our customers and their success. We do whatever it takes to make our customers successful, and we go the extra mile in how we show up as a partner with unreasonable hospitality.
+
+ - Craftsmanship: A great company is the aggregation of thousands of things done well. As they say, “how you do anything is how you do everything”. Most important is craftsmanship in building agents that are so great that people thank them at the end of a call. That’s the standard.
+
+ - Intensity: We operate with urgency, and we want to win. We are never complacent. We fight to win every deal, big or small, using the full force of the company. And when we fail, we talk about it openly and without blame so we succeed the next time.
+
+ - Family: We know that balance and intensity are compatible, and we model it in our actions and processes. We work hard, and turn on the afterburners when needed. But we pick up our parents at the airport when they’re visiting from out of town. We go to our kids’ events. And we show up for one another, in moments of celebration and hardship.
+
+
+WHAT WE OFFER
+
+We want our benefits to reflect our values and offer the following to full-time employees:
+
+ - Flexible (unlimited) paid time off
+
+ - Medical, dental, and vision benefits for you and your family
+
+ - Life insurance and disability benefits
+
+ - Retirement plan dependent on country of employment
+
+ - Parental leave
+
+ - Fertility and family building benefits
+
+ - Lunch, as well as delicious snacks and coffee to keep you energized when working onsite
+
+ - Discretionary benefit stipend giving people the ability to spend where it matters most
+
+ - Free alphorn lessons
+
+These benefits are further detailed in Sierra's policies, may vary by region and employment type, and are subject to change at any time, consistent with the terms of any applicable compensation or benefits plans. Eligible full-time employees can participate in Sierra's equity plans subject to the terms of the applicable plans and policies.
+
+
+BE YOU, WITH US
+
+We're working to bring the transformative power of AI to every organization in the world. To do so, it is important to us that the diversity of our employees represents the diversity of our customers. We believe that our work and culture are better when we encourage, support, and respect different skills and experiences represented within our team. We encourage you to apply through the link on this page even if your experience doesn't precisely match the job description.
+
+Sierra is a proud equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable federal, state or local laws, including veteran status and disability status. Hiring decisions are made by people, based on merit. If you need a reasonable accommodation for a disability, a religious practice, pregnancy or any related condition at any point in the application or interview process, contact us at accommodations@sierra.ai. Requests are handled confidentially and do not affect your candidacy.
+
+We will consider qualified applicants with arrest and conviction records in accordance with applicable fair chance laws."
+outside_europe,San Francisco,sdr_bdr,,Clera,Business Development Representative,San Francisco,On-site,Not remote,On-site role,OnSite,$70K – $80K,https://jobs.ashbyhq.com/Clera/a4b5d936-0d62-447b-8280-2d912bb7f861,ashby,2026-12-19,"ABOUT THE ROLE
+
+Join the go-to-market team as a Business Development Representative focused on generating qualified sales conversations. Your outbound work will complement the team's go-to-market engineering efforts and help build pipeline.
+
+
+WHAT YOU'LL DO
+
+ - Make cold calls to prospective customers and book qualified meetings.
+
+ - Reach prospects through email and LinkedIn outreach.
+
+ - Coordinate outbound efforts with the go-to-market engineering team.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 1 to 3 years of experience in outbound sales, sales development, or business development.
+
+ - A track record of booking qualified meetings through cold calling.
+
+ - Experience conducting outbound outreach through email and LinkedIn.
+
+
+COMPENSATION & BENEFITS
+
+Base salary: $70,000 to $80,000 annually. OTE (on-target earnings, base plus variable): $100,000 to $115,000. Earnings are uncapped when targets are exceeded.
+
+
+LOCATION
+
+On-site in San Francisco, California."
+outside_europe,United States,onboarding,,Hudl,Associate Implementation Consultant,"Lincoln, NE, United States; Omaha, NE, United States | USA - Nebraska - Lincoln Office",Unclear,Unclear,Workplace type not stated,,,https://job-boards.greenhouse.io/hudl/jobs/8399856,greenhouse,2026-11-23,"At Hudl, we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and our employees feel it—their votes helped us become one of the Top 100 Inspiring Workplaces .
+
+We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That’s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more.
+
+Ready to join us?
+
+ Your Role
+
+ We’re hiring Associate Implementation Consultants to help our Youth, Club & High School customers get set up and succeed on Hudl. Millions of athletes and coaches use our products every day, and you’ve probably been one of them. Now you can help the next club get the most out of them.
+
+ As an Associate Implementation Consultant, you’ll: 
+
+- Get customers to value fast. You’ll work alongside our team who handles account setup to ensure each customer is ready to go. When you spot trends in how customers engage, you’ll recommend resources like Hudl Academy modules or set up more sessions.
+
+- Teach and guide. You’ll lead one-to-one online training sessions and one-to-many webinars for clubs or high schools and keep detailed notes on each customer’s learning journey. This includes training for various personas: club or athletic directors, coaches, parents and athletes. 
+
+- Create helpful content. You’ll partner with our Education team to refresh and build internal and external content, like Hudl Academy courses, YouTube videos and Highspot pages. It’s a chance to build the kind of tools you wish you’d had on the sideline.
+
+- Be the customer’s voice. You’ll join weekly Sales meetings and product release meetings as needed. This includes sharing defects and feature requests with our Product team. You’ll also pass expansion opportunities to the account owner.
+
+- Pitch in. You’ll cover overflow support during peak season and lead internal training sessions for fellow Hudlies across other markets.
+
+ Location
+
+ Time spent collaborating with other teammates in-office will be an integral part of your work. This role is open to candidates based in Lincoln or Omaha, Nebraska and requires three days in the office per week.
+
+ Sport doesn’t stick to business hours, and neither do our customers. Occasional evenings and weekends will be necessary to help our customers when they need us most. Leagues launch, events go live and peak season arrives on its own schedule, so you’ll sometimes work extra evenings or weekends. If you’ve ever spent a Friday night on a sideline, you know the feeling. We plan ahead where we can and share the load across the team. We value outcomes over hours, and burnout isn’t a badge of honor here.
+
+ Must-Haves
+
+- Customer-focused. You have at least 1-2 years in a customer-centric role and a track record of strong performance, ideally in a team like Support, Implementation or Education.
+
+- A confident communicator. You have a strong presence leading and driving conversations and presentations with all customer personas.
+
+- Organized. You can manage several projects at once and keep each one moving on time.
+
+- Detail-minded. You write clearly, with excellent grammar, and you catch the small visual and written details others miss.
+
+- A team player who works well solo. You’re comfortable running with a project on your own and just as comfortable pulling in teammates when it helps.
+
+- Flexible. You’re comfortable with occasional evening or weekend work when customers need it.
+
+- AI-savvy. You use AI tools like Claude or Gemini to work smarter, whether that’s building training plans, spotting trends in customer data or freeing up time for yourself or your team members.
+
+ Nice-to-Haves
+
+- A connection to sport. You’ve played, coached or worked in High School or Club sports and you’ve seen firsthand how coaches and athletes use tools like ours.
+
+- Tools experience. You’ve worked with Salesforce, Gong, Zoom, Slack or a learning management system (LMS).
+
+- Education. You have a bachelor’s degree or an equivalent mix of education and experience.
+
+- Product know-how. You’re familiar with Hudl’s suite of products.
+
+ Our Role
+
+- Champion work-life harmony . We’ll give you the flexibility you need in your work life (e.g., flexible vacation time, company-wide holidays and more) so you can enjoy your personal life too. Plus, every five years, we give you a paid sabbatical to unplug and recharge. 
+
+- Guarantee autonomy . We have an open, honest culture and we trust our people from day one. Your team will support you, but you’ll own your work and have the agency to try new ideas. 
+
+- Encourage career growth . We’re lifelong learners who encourage professional development. We’ll give you tons of resources and opportunities to keep growing.
+
+- Provide an environment to help you succeed . We're always investing in our offices, designing incredible spaces with our employees in mind. But whether you’re at the office or working remotely, we’ll provide you the tech stack and hardware to do your best work.
+
+- Take care of your mental and physical health. Medical plans tailored for you and your family—including vision, dental, and fertility benefits—and stay supported with our EAP and Employee Resource Groups.
+
+- Contribute to your 401(K) . Yep, that’s free money. We’ll match up to 4% of your own contribution.
+
+ Compensation
+ The base salary range for this role is displayed below— starting salaries will typically fall near the middle of this range. 
+
+ We make compensation decisions based on an individual's experience, skills and education in line with our internal pay equity practices.
+
+ Base Salary Range
+ $45,000 — $55,000 USD 
+
+ Privacy Policy 
+
+ Hudl Applicant and Candidate Privacy Policy"
+outside_europe,New York,sdr_bdr,,Natter,Sales Development Representative (SDR),New York,Hybrid,Not remote,Hybrid role,Hybrid,,https://jobs.ashbyhq.com/Natter/2c76be97-bdde-4e4a-9810-e5f2c008867b,ashby,2026-10-21,"SALES DEVELOPMENT REPRESENTATIVE (SDR)
+
+Natter is the first AI voice platform for enterprise employee listening. Instead of static surveys, Natter enables real-time, voice-led conversations with thousands of employees - capturing, analyzing, and synthesizing qualitative insight at enterprise scale.
+
+Natter is already being used by some of the world’s largest companies, ranging from big four consultancies like Deloitte and Accenture, global enterprise organizations like LEGO Group and ServiceNow, to technology innovators like Miro.
+
+Natter’s conversational AI platform allows tens of thousands of users to simultaneously share ideas and feedback through real-time video conversations. Its uniquely scalable tech allows anyone with a smartphone to, literally, have a say on the most important decisions - ranging from workplace strategy, sales enablement,  to new product offerings.
+
+They have recently closed a $15M Series A and launched Natalie, the world’s first real-time, Conversational AI-Voice Agent for the workforce. Natalie will redefine the future of people listening, engaging employees through live, meaningful conversations and transforming thousands of real-time discussions into actionable insights. These insights inform strategy, transformation, culture, product, and go-to-market initiatives - helping organisations turn employee voice into tangible business impact.
+
+
+
+
+LOCATION
+
+In office: NYC based, 4 days a week in office. This is a brand-new team and we want to build it in one room: hearing each other’s calls, coaching live, and sharing what works. If you’re looking for a remote or highly flexible role, this one isn’t for you.
+
+Right to work: You must already be authorized to work in the US. We can’t offer visa sponsorship for this role.
+
+
+
+
+COMPENSATION
+
+Base salary: $75,000 to $85,000
+
+On-target earnings: $105,000 to $115,000 ($30,000 variable at 100% of target)
+
+
+
+We’re committed to building a diverse team and welcome people from all backgrounds to apply. If you’re excited about this role and our mission but aren’t sure you meet every qualification, reach out anyway. You may be just the right candidate.
+
+
+
+
+THE ROLE
+
+We’re hiring Sales Development Representatives to form our first SDR team. Led by a manager who has built and run BDR teams in a similar market and is doing this job himself today alongside our highly experienced GTM Lead and Enterprise AEs.
+
+Most listening tools tell a company what is happening. Our platform uses AI and real-time video conversations to tell them why. You’ll take that to senior HR, People, Sales and Revenue leaders at companies with 2,000+ employees, mostly in the US, with some UK and Europe.
+
+The role is purely outbound and phone-first. Cold calling is about 90% of the job, with LinkedIn and email in support. There is minimal inbound, so the pipeline you build is the pipeline we have.
+
+This is 12 to 18 months of hard, repetitive work, on the phone, in an office. In return, you’ll learn enterprise sales from people who have done it, and take a route designed to lead into a closing role.For the right candidate, this is a place on the founding sales team, with the chance to help write the playbook future SDRs will use.
+
+
+
+What You’ll Do:
+
+ - Cold call VPs and C-suite leaders at large enterprises every day.
+
+ - Research accounts and identify the right people to call.
+
+ - Handle objections on the spot and explain a nuanced product in plain language.
+
+ - Book qualified meetings for our Account Executives.
+
+ - Write LinkedIn and email outreach that supports your calls.
+
+ - Feed what you hear on the phone back into our target customer profile, messaging and scripts, which are still being refined.
+
+ - Work toward a quarterly pipeline target.
+   
+   
+
+
+EXPERIENCE:
+
+You might be a good fit if you have:
+
+ - 0 to 18 months’ experience in B2B outbound sales. Recruitment backgrounds and adjacent experience are welcome too.
+
+ - A real appetite for cold calling. You enjoy it, or you’re sure you will.
+
+ - The presence to sound credible to senior buyers and to present to a room of executives.
+
+ - Quick thinking, with the ability to handle an unexpected objection and keep the conversation going.
+
+ - Resilience: you can hear “no” all morning and make the next call with the same energy.
+
+ - Drive and ambition, and a willingness to work hard to build your career.
+
+ - A bias to action. When something isn’t working, you try something else rather than wait to be told.
+
+ - The ability to take coaching and apply it on the very next call.
+
+ - A preference for working in an office, alongside your team.
+
+ - Exceptional recent graduates with no sales experience are encouraged to apply.
+
+ - Evidence of drive outside work, such as competitive sport, running a society, or working through college, is a major advantage."
+outside_europe,United States,founders_associate,,Nooks,Founding AE – Founder's Office,United States (Any Time Zone),Unclear,Unclear,Workplace type not stated,,,https://jobs.ashbyhq.com/nooks/268125e8-19ae-4b3a-ab6b-8120dfbb67eb,ashby,2026-11-12,"ABOUT NOOKS.AI http://Nooks.ai:
+
+Nooks is the Revenue Agent Platform where human sellers and AI agents work together to drive pipeline and win more deals. Sellers and agents operate within a single platform, sharing account context and infrastructure across the entire revenue lifecycle, from first touch to renewal. Trained on over a billion real sales interactions, Nooks agents learn and improve outcomes with every deal. More than 2,000 companies run their revenue teams on Nooks. We are backed by General Catalyst CVF, Kleiner Perkins, Lachy Groom and other investors.
+
+
+
+
+ABOUT THE TEAM
+
+The Founder's Office – GTM Innovation Team works directly with our CEO, Dan Lee, on GTM innovation: testing new products, new motions and new ways of selling, then figuring out what's ready to scale across the company. Internally, we call the people on this team our astronauts.
+
+The team is small and new. Today it includes a GTM leader who is taking our newest product to market and a GTM engineer who extends Dan's reach on deals, executive relationships and pipeline. You'll join as a peer, sitting between the product team building something new and the sales team that will eventually sell it at scale.
+
+
+THE ROLE
+
+We're hiring a Founding AE to sell Nooks' newest products before there is a playbook for them. You'll take products from early access to repeatable revenue: finding the first buyers, running fast trials, closing lighthouse customers and turning what you learn into the motion our broader sales team will run.
+
+This is not a standard, scaled AE role. You'll work side by side with Dan, our founders and the product team. You'll carry a number, but your job is just as much to figure out who buys, why they buy, how we price it and the fastest path from first call to live customer. When a product is ready to scale, you'll help hand it to the broader sales team and move on to the next bet.
+
+
+WHAT YOU'LL DO
+
+ - Own the full sales cycle for new products, from first conversation through trial, close and handoff to onboarding.
+
+ - Get customers live fast. Define the minimum a customer needs to start a trial, cut unnecessary steps and create urgency on both sides.
+
+ - Find the right buyers. Test ICP, persona and messaging hypotheses, and learn where each product lands best.
+
+ - Shape pricing and packaging with our founders as you learn what customers will pay for.
+
+ - Partner with product and engineering. Bring customer feedback into the roadmap and help decide what has to ship before a product can scale.
+
+ - Work across the GTM org. Partner with AEs, CSMs and marketing on sourced opportunities, existing customers and launch campaigns.
+
+ - Build the playbook. Document what works, including pitch, demo flow, trial criteria and objection handling, so the broader sales team can scale it.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 4+ years of quota-carrying B2B SaaS sales experience with a consistent record of closing.
+
+ - Experience selling a new product, opening a new market or being an early AE at a startup.
+
+ - Comfort selling something that is still being built, and the judgment to know what to promise.
+
+ - A bias for action. You move deals forward without waiting for a process to exist.
+
+ - Strong product intuition and credibility with technical buyers and senior executives.
+
+ - Curiosity and pattern recognition. You turn customer conversations into clear insight for product and GTM.
+
+ - Low ego and high ownership. You're as happy writing the playbook as you are closing the deal.
+
+Nice to have
+
+ - Experience selling AI, automation or agent products.
+
+ - Experience as a founder, a founding AE or in a founder's office role.
+
+
+WHY THIS ROLE
+
+ - Work directly with the CEO. You'll be part of the Founder's Office and in the room for the decisions that shape our next products.
+
+ - Be first on what's next. You'll sell products before anyone else at Nooks does and help define how they go to market.
+
+ - Startup scope with real momentum. You get a 0-to-1 mandate, plus 2,000+ customers and a sales team ready to scale what works.
+
+ - Grow fast. The skills here, including selling, pricing, launching and building teams, set you up for GTM leadership.
+
+
+
+
+EQUAL EMPLOYMENT OPPORTUNITY STATEMENT
+
+Nooks is an equal opportunity employer committed to fostering a diverse and inclusive workforce. We believe in providing equal employment opportunities to all individuals regardless of race, color, religion, gender, gender identity, sexual orientation, national origin, age, disability, veteran status, or any other characteristic protected by law.  
+
+Nooks does not discriminate in hiring, promotion, compensation, or any other employment practices, and we are committed to ensuring a workplace that is free from discrimination, harassment, and retaliation. We encourage individuals from all backgrounds to apply and join our team."
+outside_europe,San Francisco,founders_associate,,Nooks,Founding AE – Founder's Office,San Francisco,Hybrid,Not remote,Hybrid role,Hybrid,,https://jobs.ashbyhq.com/nooks/79caa0ff-b09f-4884-b4d4-d9f8ab16d237,ashby,2026-11-12,"ABOUT NOOKS.AI http://Nooks.ai:
+
+Nooks is the Revenue Agent Platform where human sellers and AI agents work together to drive pipeline and win more deals. Sellers and agents operate within a single platform, sharing account context and infrastructure across the entire revenue lifecycle, from first touch to renewal. Trained on over a billion real sales interactions, Nooks agents learn and improve outcomes with every deal. More than 2,000 companies run their revenue teams on Nooks. We are backed by General Catalyst CVF, Kleiner Perkins, Lachy Groom and other investors.
+
+
+
+
+ABOUT THE TEAM
+
+The Founder's Office – GTM Innovation Team works directly with our CEO, Dan Lee, on GTM innovation: testing new products, new motions and new ways of selling, then figuring out what's ready to scale across the company. Internally, we call the people on this team our astronauts.
+
+The team is small and new. Today it includes a GTM leader who is taking our newest product to market and a GTM engineer who extends Dan's reach on deals, executive relationships and pipeline. You'll join as a peer, sitting between the product team building something new and the sales team that will eventually sell it at scale.
+
+
+THE ROLE
+
+We're hiring a Founding AE to sell Nooks' newest products before there is a playbook for them. You'll take products from early access to repeatable revenue: finding the first buyers, running fast trials, closing lighthouse customers and turning what you learn into the motion our broader sales team will run.
+
+This is not a standard, scaled AE role. You'll work side by side with Dan, our founders and the product team. You'll carry a number, but your job is just as much to figure out who buys, why they buy, how we price it and the fastest path from first call to live customer. When a product is ready to scale, you'll help hand it to the broader sales team and move on to the next bet.
+
+
+WHAT YOU'LL DO
+
+ - Own the full sales cycle for new products, from first conversation through trial, close and handoff to onboarding.
+
+ - Get customers live fast. Define the minimum a customer needs to start a trial, cut unnecessary steps and create urgency on both sides.
+
+ - Find the right buyers. Test ICP, persona and messaging hypotheses, and learn where each product lands best.
+
+ - Shape pricing and packaging with our founders as you learn what customers will pay for.
+
+ - Partner with product and engineering. Bring customer feedback into the roadmap and help decide what has to ship before a product can scale.
+
+ - Work across the GTM org. Partner with AEs, CSMs and marketing on sourced opportunities, existing customers and launch campaigns.
+
+ - Build the playbook. Document what works, including pitch, demo flow, trial criteria and objection handling, so the broader sales team can scale it.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 4+ years of quota-carrying B2B SaaS sales experience with a consistent record of closing.
+
+ - Experience selling a new product, opening a new market or being an early AE at a startup.
+
+ - Comfort selling something that is still being built, and the judgment to know what to promise.
+
+ - A bias for action. You move deals forward without waiting for a process to exist.
+
+ - Strong product intuition and credibility with technical buyers and senior executives.
+
+ - Curiosity and pattern recognition. You turn customer conversations into clear insight for product and GTM.
+
+ - Low ego and high ownership. You're as happy writing the playbook as you are closing the deal.
+
+Nice to have
+
+ - Experience selling AI, automation or agent products.
+
+ - Experience as a founder, a founding AE or in a founder's office role.
+
+
+WHY THIS ROLE
+
+ - Work directly with the CEO. You'll be part of the Founder's Office and in the room for the decisions that shape our next products.
+
+ - Be first on what's next. You'll sell products before anyone else at Nooks does and help define how they go to market.
+
+ - Startup scope with real momentum. You get a 0-to-1 mandate, plus 2,000+ customers and a sales team ready to scale what works.
+
+ - Grow fast. The skills here, including selling, pricing, launching and building teams, set you up for GTM leadership.
+
+
+
+
+EQUAL EMPLOYMENT OPPORTUNITY STATEMENT
+
+Nooks is an equal opportunity employer committed to fostering a diverse and inclusive workforce. We believe in providing equal employment opportunities to all individuals regardless of race, color, religion, gender, gender identity, sexual orientation, national origin, age, disability, veteran status, or any other characteristic protected by law.  
+
+Nooks does not discriminate in hiring, promotion, compensation, or any other employment practices, and we are committed to ensuring a workplace that is free from discrimination, harassment, and retaliation. We encourage individuals from all backgrounds to apply and join our team."
