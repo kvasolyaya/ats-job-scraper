@@ -12,7 +12,6 @@ Customer.io,greenhouse,customerio,BDR seen in search
 Remote,greenhouse,remotecom,SDR EMEA/UKI seen in search
 SaaS.group,greenhouse,saasgroup,EU board; SDR seen in search
 Kinsta,lever,kinsta,SDR EMEA seen in search
-360Learning,lever,360learning,BDR seen in search
 Jeeves,lever,tryjeeves,SDR seen in search
 Grafana Labs,greenhouse,grafanalabs,found via SDR Germany remote posting 2026-12-11
 Avomind,workable,avomind,found via search 2026-12-11
@@ -383,3 +382,8 @@ Janea Systems,ashby,janea-systems,web search discovery 2026-12-21 (verify on nex
 ecosio,greenhouse,ecosio,web search discovery 2026-12-21 (verify on next scrape)
 Encord,ashby,encord,web search discovery 2026-12-21 (verify on next scrape)
 Rogo,ashby,Rogo,web search discovery 2026-12-21 (verify on next scrape)
+Rho,ashby,rho,web search discovery 2026-12-23 (verify on next scrape)
+Primer,ashby,primer.io,web search discovery 2026-12-23 (verify on next scrape)
+PushPress,lever,pushpress,web search discovery 2026-12-23 (verify on next scrape)
+Honeysales,personio,honeysales-gmbh,web search discovery 2026-12-23 (verify on next scrape)
+FloQast,lever,floqast,web search discovery 2026-12-23 (verify on next scrape)
